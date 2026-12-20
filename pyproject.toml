@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "rur"
+version = "0.1.0"
+description = "Measures how multilingual sentence-embedding models handle spelling variation in Roman Urdu"
+requires-python = ">=3.11"
+dependencies = [
+    # Pinned: newer releases of these three ship DLLs that Windows Smart App Control blocks.
+    "sentence-transformers>=5,<6",
+    "transformers>=4.57,<5",
+    "torch==2.9.1",
+    "pandas",
+    "numpy",
+    "scikit-learn==1.7.2",
+    "matplotlib",
+]
+
+[project.optional-dependencies]
+dev = ["pytest"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

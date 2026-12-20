@@ -1,0 +1,12 @@
+# Python
+.venv/
+__pycache__/
+*.egg-info/
+.pytest_cache/
+
+# Embedding cache and downloaded public datasets (rebuilt by scripts/run_all.py)
+.cache/
+data/external/
+
+# Raw Google Form exports: never committed, only the anonymised data/parallel.csv is
+data/raw/
