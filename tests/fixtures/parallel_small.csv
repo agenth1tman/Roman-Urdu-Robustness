@@ -1,0 +1,26 @@
+sentence_id,script,writer_id,text,label
+1,en,0,Today was a very good day.,positive
+1,ur,0,آج بہت اچھا دن تھا۔,positive
+1,roman,1,aaj bohat acha din tha,positive
+1,roman,2,aj bht acha din tha,positive
+1,roman,3,aaj bohot achha din tha,positive
+2,en,0,I do not like this food at all.,negative
+2,ur,0,مجھے یہ کھانا بالکل پسند نہیں ہے۔,negative
+2,roman,1,mujhe ye khana bilkul pasand nahi hai,negative
+2,roman,2,mujhy yeh khana bilkul pasand nhi hai,negative
+2,roman,3,mujhe yeh khana bilkul pasand nahin hy,negative
+3,en,0,What are you doing tomorrow?,neutral
+3,ur,0,تم کل کیا کر رہے ہو؟,neutral
+3,roman,1,tum kal kya kar rahe ho,neutral
+3,roman,2,tum kal kia kr rhe ho,neutral
+3,roman,3,tm kal kya kar rahay ho,neutral
+4,en,0,Life is very beautiful.,positive
+4,ur,0,زندگی بہت خوبصورت ہے۔,positive
+4,roman,1,zindagi bohat khubsurat hai,positive
+4,roman,2,zindgi bht khoobsurat hai,positive
+4,roman,3,zindagi bohot khubsoorat hy,positive
+5,en,0,Why is he always late?,negative
+5,ur,0,وہ ہمیشہ دیر سے کیوں آتا ہے؟,negative
+5,roman,1,wo hamesha dair se kyun ata hai,negative
+5,roman,2,woh hamesha der se kyu ata hai,negative
+5,roman,3,wo hmesha dair sy kyun aata hy,negative
