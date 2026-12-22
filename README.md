@@ -41,6 +41,8 @@ Every number in the Results section is read from `results/tables/`. Each is a ra
 
 `data/parallel.csv` holds each sentence in English, in Urdu script and in every writer's Roman Urdu spelling. See [data/DATASHEET.md](data/DATASHEET.md) for how it was collected.
 
+`data/sentences.csv` holds the sentences themselves. `scripts/make_form.py` turns it into a Google Form, and `scripts/import_responses.py` turns the form's export into `data/parallel.csv`, dropping timestamps, anything personal, and anyone who did not agree to publication.
+
 ## Models and datasets used
 
 | Name | Used for | Licence |

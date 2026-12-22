@@ -28,6 +28,10 @@ class DataError(ValueError):
     """Raised when the CSV breaks one or more of the rules in `validate`."""
 
 
+def has_urdu_letters(text: str) -> bool:
+    return bool(_URDU_LETTER.search(text))
+
+
 def clean_text(text: str) -> str:
     """Tidy a text without touching its spelling.
 
@@ -72,9 +76,9 @@ def validate(df: pd.DataFrame) -> list[str]:
         text = str(row.text)
         if not text.strip():
             problems.append(f"line {line}: text is empty")
-        elif row.script == "ur" and not _URDU_LETTER.search(text):
+        elif row.script == "ur" and not has_urdu_letters(text):
             problems.append(f"line {line}: script is 'ur' but the text has no Urdu letters")
-        elif row.script in ("en", "roman") and _URDU_LETTER.search(text):
+        elif row.script in ("en", "roman") and has_urdu_letters(text):
             problems.append(f"line {line}: script is '{row.script}' but the text has Urdu letters")
 
     if not ids_ok:
