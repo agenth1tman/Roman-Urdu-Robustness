@@ -32,8 +32,9 @@ CONSENT_NO = "No, do not use my answers"
 FORM_TITLE = "How do you type Urdu in English letters?"
 FORM_DESCRIPTION = (
     "You will see {n} short sentences in Urdu script. Type each one in Roman Urdu, "
-    "the way you would text a friend. There is no correct spelling: please do not look "
-    "anything up or copy anyone else.\n\n"
+    "the way you would text a friend. Some sentences have English words in them; write those "
+    "however you normally would. Please keep the same words as the sentence and only choose "
+    "how to spell them. There is no correct spelling: do not look anything up or copy anyone else.\n\n"
     "Your answers will be published as part of a public dataset for a student project. "
     "The form does not ask for your name or email. Each person is stored as a number only."
 )
