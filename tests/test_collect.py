@@ -100,7 +100,7 @@ def test_blank_template_is_refused_with_line_numbers(tmp_path):
 
 def test_advice_compares_with_the_plan(sentences):
     advice = " ".join(sentence_advice(sentences))
-    assert "the plan is 30" in advice and "sentence 1 has 5 Urdu words" in advice
+    assert "the plan is 36" in advice and "sentence 1 has 5 Urdu words" in advice
 
 
 def test_form_script_has_every_question_and_no_roman_version(sentences):

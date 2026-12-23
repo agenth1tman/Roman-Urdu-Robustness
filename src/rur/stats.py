@@ -11,8 +11,8 @@ per sentence (the numerator) divided by something else counted per sentence
 So one function, `ratio_ci`, covers all of them. A plain average is the
 special case where every denominator is 1.
 
-The bootstrap: we only have ~30 sentences, and a different 30 would give a
-different number. To see how different, we draw 30 sentences from our own 30
+The bootstrap: we only have ~36 sentences, and a different 36 would give a
+different number. To see how different, we draw 36 sentences from our own 36
 *with replacement* (some appear twice, some not at all), recompute the number,
 and repeat thousands of times. The middle 95% of those numbers is the interval.
 """

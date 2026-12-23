@@ -2,10 +2,10 @@
 
 Three jobs:
 
-1. `load_sentences` reads and checks data/sentences.csv (the 30 sentences,
+1. `load_sentences` reads and checks data/sentences.csv (the sentences,
    each in English and Urdu script, with its label).
 2. `form_script` turns them into a small Google Apps Script program. Pasted
-   into script.google.com, it creates the form, so nobody has to type 30
+   into script.google.com, it creates the form, so nobody has to type the
    questions by hand.
 3. `convert_responses` turns the CSV that Google Forms exports (one row per
    person, one column per question) into the shape the experiments need (one
@@ -25,6 +25,9 @@ import pandas as pd
 from rur.data import COLUMNS, LABELS, DataError, clean_text, has_urdu_letters, read_raw
 
 SENTENCE_COLUMNS = ["sentence_id", "label", "en", "ur"]
+
+# 30 sentences as in the brief, plus 6 requests ("write me an email"), which are neutral.
+PLAN = {"positive": 10, "negative": 10, "neutral": 16}
 
 CONSENT_QUESTION = "Do you agree that your answers can be published anonymously?"
 CONSENT_YES = "Yes, I agree"
@@ -76,14 +79,14 @@ def load_sentences(path: str | Path) -> pd.DataFrame:
 
 
 def sentence_advice(sentences: pd.DataFrame) -> list[str]:
-    """Differences from the plan in the brief. Worth a look, but not errors."""
+    """Differences from the plan. Worth a look, but not errors."""
     advice = []
-    if len(sentences) != 30:
-        advice.append(f"there are {len(sentences)} sentences, the plan is 30")
+    if len(sentences) != sum(PLAN.values()):
+        advice.append(f"there are {len(sentences)} sentences, the plan is {sum(PLAN.values())}")
     for label in LABELS:
         count = (sentences["label"] == label).sum()
-        if count != 10:
-            advice.append(f"{count} sentences are {label}, the plan is 10")
+        if count != PLAN[label]:
+            advice.append(f"{count} sentences are {label}, the plan is {PLAN[label]}")
     for row in sentences.itertuples():
         words = len(row.ur.split())
         if not 6 <= words <= 12:

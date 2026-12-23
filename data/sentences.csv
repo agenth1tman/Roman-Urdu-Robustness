@@ -1,31 +1,37 @@
-sentence_id,label,mixed,en,ur
-1,positive,yes,"Today's match was amazing, our team won.",آج کا میچ بہت زبردست تھا، ہماری ٹیم جیت گئی۔
-2,negative,no,I could not sleep all night and my head hurts.,مجھے رات بھر نیند نہیں آئی اور سر میں درد ہے۔
-3,neutral,yes,What time will tomorrow's class start?,کل کی کلاس کتنے بجے شروع ہو گی؟
-4,positive,no,My mother's cooking is always very good.,امی کے ہاتھ کا کھانا ہمیشہ بہت اچھا ہوتا ہے۔
-5,negative,yes,"My phone has broken again, I am very angry.",میرا فون پھر خراب ہو گیا ہے، بہت غصہ آ رہا ہے۔
-6,neutral,no,He went to the market with his brother yesterday.,وہ کل اپنے بھائی کے ساتھ بازار گیا تھا۔
-7,positive,yes,"My result was very good, everyone at home is happy.",میرا رزلٹ بہت اچھا آیا ہے، سب گھر والے خوش ہیں۔
-8,negative,no,"Why did he lie to me, it really hurt.",اس نے مجھ سے جھوٹ کیوں بولا، بہت دکھ ہوا۔
-9,neutral,yes,The teacher said the assignment has to be submitted by Monday.,ٹیچر نے کہا ہے کہ اسائنمنٹ پیر تک جمع کروانی ہے۔
-10,positive,no,"Life is very beautiful, we should just stay happy.",زندگی بہت خوبصورت ہے، بس خوش رہنا چاہیے۔
-11,negative,yes,The internet is so slow that nothing is working.,انٹرنیٹ اتنا سلو ہے کہ کچھ بھی نہیں چل رہا۔
-12,neutral,no,Who put this book on the table?,یہ کتاب میز پر کس نے رکھی ہے؟
-13,positive,yes,"I liked this film a lot, the story was wonderful.",یہ فلم مجھے بہت پسند آئی، کہانی کمال کی تھی۔
-14,negative,no,Everything has become very expensive these days.,آج کل ہر چیز بہت مہنگی ہو گئی ہے۔
-15,neutral,yes,The bus stop is about ten minutes away from here.,بس سٹاپ یہاں سے تقریباً دس منٹ دور ہے۔
-16,positive,no,"You helped me a lot, thank you from the heart.",تم نے میری بہت مدد کی، دل سے شکریہ۔
-17,negative,yes,The driver was very rude and also charged too much.,ڈرائیور نے بہت بدتمیزی کی اور پیسے بھی زیادہ لیے۔
-18,neutral,no,Grandmother's house is right near our house.,نانی کا گھر ہمارے گھر کے پاس ہی ہے۔
-19,positive,yes,"The new cafe is very good, its coffee is excellent.",نیا کیفے بہت اچھا ہے، وہاں کی کافی لاجواب ہے۔
-20,negative,no,"He never comes on time, I do not like it at all.",وہ کبھی وقت پر نہیں آتا، مجھے بالکل پسند نہیں۔
-21,neutral,yes,I have sent you the link on WhatsApp.,میں نے تمہیں لنک واٹس ایپ پر بھیج دیا ہے۔
-22,positive,no,The weather has become lovely after the rain.,بارش کے بعد موسم بہت پیارا ہو گیا ہے۔
-23,negative,yes,"The paper was very hard, I did not understand anything.",پیپر بہت مشکل تھا، مجھے کچھ سمجھ نہیں آیا۔
-24,neutral,no,Have you eaten lunch?,کیا تم نے دوپہر کا کھانا کھا لیا ہے؟
-25,positive,yes,The trip with all my friends was great fun.,سب دوستوں کے ساتھ ٹرپ پر بہت مزہ آیا۔
-26,negative,no,There is so much trash in the street that it is hard even to walk.,گلی میں اتنا گند ہے کہ چلنا بھی مشکل ہے۔
-27,neutral,yes,The library closes at five o'clock on Saturday.,لائبریری ہفتے کے دن پانچ بجے بند ہوتی ہے۔
-28,positive,no,The children are very happy playing in the garden.,بچے باغ میں کھیل کر بہت خوش ہو رہے ہیں۔
-29,negative,yes,"We got late again because of traffic, the day was ruined.",ٹریفک کی وجہ سے پھر لیٹ ہو گئے، دن برباد ہو گیا۔
-30,neutral,no,Tell me where this road goes.,مجھے بتاؤ کہ یہ راستہ کہاں جاتا ہے۔
+sentence_id,label,mixed,request,en,ur
+1,positive,yes,no,"Today's match was amazing, our team won.",آج کا میچ بہت زبردست تھا، ہماری ٹیم جیت گئی۔
+2,negative,no,no,I could not sleep all night and my head hurts.,مجھے رات بھر نیند نہیں آئی اور سر میں درد ہے۔
+3,neutral,yes,no,What time will tomorrow's class start?,کل کی کلاس کتنے بجے شروع ہو گی؟
+4,positive,no,no,My mother's cooking is always very good.,امی کے ہاتھ کا کھانا ہمیشہ بہت اچھا ہوتا ہے۔
+5,negative,yes,no,"My phone has broken again, I am very angry.",میرا فون پھر خراب ہو گیا ہے، بہت غصہ آ رہا ہے۔
+6,neutral,no,no,He went to the market with his brother yesterday.,وہ کل اپنے بھائی کے ساتھ بازار گیا تھا۔
+7,positive,yes,no,"My result was very good, everyone at home is happy.",میرا رزلٹ بہت اچھا آیا ہے، سب گھر والے خوش ہیں۔
+8,negative,no,no,"Why did he lie to me, it really hurt.",اس نے مجھ سے جھوٹ کیوں بولا، بہت دکھ ہوا۔
+9,neutral,yes,no,The teacher said the assignment has to be submitted by Monday.,ٹیچر نے کہا ہے کہ اسائنمنٹ پیر تک جمع کروانی ہے۔
+10,positive,no,no,"Life is very beautiful, we should just stay happy.",زندگی بہت خوبصورت ہے، بس خوش رہنا چاہیے۔
+11,negative,yes,no,The internet is so slow that nothing is working.,انٹرنیٹ اتنا سلو ہے کہ کچھ بھی نہیں چل رہا۔
+12,neutral,no,no,Who put this book on the table?,یہ کتاب میز پر کس نے رکھی ہے؟
+13,positive,yes,no,"I liked this film a lot, the story was wonderful.",یہ فلم مجھے بہت پسند آئی، کہانی کمال کی تھی۔
+14,negative,no,no,Everything has become very expensive these days.,آج کل ہر چیز بہت مہنگی ہو گئی ہے۔
+15,neutral,yes,no,The bus stop is about ten minutes away from here.,بس سٹاپ یہاں سے تقریباً دس منٹ دور ہے۔
+16,positive,no,no,"You helped me a lot, thank you from the heart.",تم نے میری بہت مدد کی، دل سے شکریہ۔
+17,negative,yes,no,The driver was very rude and also charged too much.,ڈرائیور نے بہت بدتمیزی کی اور پیسے بھی زیادہ لیے۔
+18,neutral,no,no,Grandmother's house is right near our house.,نانی کا گھر ہمارے گھر کے پاس ہی ہے۔
+19,positive,yes,no,"The new cafe is very good, its coffee is excellent.",نیا کیفے بہت اچھا ہے، وہاں کی کافی لاجواب ہے۔
+20,negative,no,no,"He never comes on time, I do not like it at all.",وہ کبھی وقت پر نہیں آتا، مجھے بالکل پسند نہیں۔
+21,neutral,yes,no,I have sent you the link on WhatsApp.,میں نے تمہیں لنک واٹس ایپ پر بھیج دیا ہے۔
+22,positive,no,no,The weather has become lovely after the rain.,بارش کے بعد موسم بہت پیارا ہو گیا ہے۔
+23,negative,yes,no,"The paper was very hard, I did not understand anything.",پیپر بہت مشکل تھا، مجھے کچھ سمجھ نہیں آیا۔
+24,neutral,no,no,Have you eaten lunch?,کیا تم نے دوپہر کا کھانا کھا لیا ہے؟
+25,positive,yes,no,The trip with all my friends was great fun.,سب دوستوں کے ساتھ ٹرپ پر بہت مزہ آیا۔
+26,negative,no,no,There is so much trash in the street that it is hard even to walk.,گلی میں اتنا گند ہے کہ چلنا بھی مشکل ہے۔
+27,neutral,yes,no,The library closes at five o'clock on Saturday.,لائبریری ہفتے کے دن پانچ بجے بند ہوتی ہے۔
+28,positive,no,no,The children are very happy playing in the garden.,بچے باغ میں کھیل کر بہت خوش ہو رہے ہیں۔
+29,negative,yes,no,"We got late again because of traffic, the day was ruined.",ٹریفک کی وجہ سے پھر لیٹ ہو گئے، دن برباد ہو گیا۔
+30,neutral,no,no,Tell me where this road goes.,مجھے بتاؤ کہ یہ راستہ کہاں جاتا ہے۔
+31,neutral,yes,yes,Write me an email asking for leave.,مجھے چھٹی کے لیے ایک ای میل لکھ دو۔
+32,neutral,no,yes,Explain the meaning of this in simple words.,اس کا آسان الفاظ میں مطلب سمجھا دو۔
+33,neutral,yes,yes,Make a short summary of this paragraph.,اس پیراگراف کا چھوٹا سا خلاصہ بنا دو۔
+34,neutral,no,yes,Remind me tomorrow at seven in the morning.,مجھے کل صبح سات بجے یاد دلا دینا۔
+35,neutral,yes,yes,"Why is this code not running, fix it.",یہ کوڈ کیوں نہیں چل رہا، ٹھیک کر دو۔
+36,neutral,no,yes,Tell me an easy recipe for dinner.,رات کے کھانے کے لیے کوئی آسان ترکیب بتاؤ۔
