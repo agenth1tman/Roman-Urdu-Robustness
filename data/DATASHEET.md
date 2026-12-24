@@ -30,7 +30,7 @@ One row per sentence, per script, per writer.
 ## Cleaning
 
 - 19 responses were received by 2026-12-25. Three were left out: one person did not agree to publication, one typed everything in Urdu script, and one replied to the sentences instead of typing them. 16 writers remain.
-- `wording.csv` marks answers where a writer changed a word and not only its spelling. The marks were suggested by `src/rur/wording.py`. Checked by hand: TODO
+- `wording.csv` marks answers where a writer changed a word and not only its spelling. The marks were suggested by `src/rur/wording.py` and then corrected in one pass over all 576 answers, before any experiment was run on this data. The rule: a main word that was swapped, added or dropped counts as changed; a typo does not. The corrected marks have not been checked by an Urdu speaker.
 - The loader (`src/rur/data.py`) only tidies spacing. Spelling and letter case are left as typed.
 
 ## Known limits

@@ -1,0 +1,14 @@
+key,value
+data_file,data/parallel.csv
+sentences,36
+writers,16
+min_writers_per_sentence,16
+max_writers_per_sentence,16
+models,minilm labse e5-small
+seed,0
+bootstrap_resamples,10000
+rusad_reviews,10999
+answers,576
+answers_with_changed_words,165
+variant_lookup_used,no
+abbreviations_redirected,1012

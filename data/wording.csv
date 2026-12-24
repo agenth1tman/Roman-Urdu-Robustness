@@ -4,7 +4,7 @@ sentence_id,writer_id,text,unusual_words,missing_words,same_words
 1,3,AJ ka match bohot zabardast thaa hamari teem Jeet gai,,,yes
 1,4,Aj ka match bohat zabardast tha. Humari team jeet hai.,,,yes
 1,5,"aaj ka match bohat zabardast tha, hamari team jeet gayi.",,,yes
-1,6,"aj ka math boht zabardast tha, humari team jeet gayi.",math,میچ,no
+1,6,"aj ka math boht zabardast tha, humari team jeet gayi.",math,میچ,yes
 1,7,"Aaj ka match bohot zabardastbtha, humari team Jeet gayi",,,yes
 1,8,"Aaj ka match bohot zabardast tha , hamari team jeet gai",,,yes
 1,9,"Aj ka match boht zabardast tha, hamari team jeet gayi.",,,yes
@@ -43,7 +43,7 @@ sentence_id,writer_id,text,unusual_words,missing_words,same_words
 3,10,kul ki class kis time shuru hogi?,time,کتنے بجے,no
 3,11,Kal ki class kitne baje shuru ho gi,,,yes
 3,12,kal ki class kithnay bajay shuru ho gi.,,,yes
-3,13,Kal ki class kitnay bahy shuru hogi?,,بجے,no
+3,13,Kal ki class kitnay bahy shuru hogi?,,بجے,yes
 3,14,Kal ki class kitny bajy shuru hogi,,,yes
 3,15,Kal class kitney bajey hai?,,شروع,no
 3,16,Kal ki class kitnai bajai shuru hogi?,,,yes
@@ -86,7 +86,7 @@ sentence_id,writer_id,text,unusual_words,missing_words,same_words
 6,5,woh kal apnay bhai ke saath bazaar gaya tha.,,,yes
 6,6,woh kal apney bhai ke sath bazar gaya tha.,,,yes
 6,7,Wo Kal Apne Bhai ke Sath bazaar gya tha,,,yes
-6,8,Wo kal apnay bhai k saath bahar gaya tha,,,yes
+6,8,Wo kal apnay bhai k saath bahar gaya tha,,,no
 6,9,Wo kal apny bhai k sth bazar gya tha.,,,yes
 6,10,wo kul apnai bhai kai sath market gaya tha,market,بازار,no
 6,11,Wo kal apne bhai ke sath bazaar gaya tha,,,yes
@@ -98,12 +98,12 @@ sentence_id,writer_id,text,unusual_words,missing_words,same_words
 7,1,"mera result bohat acha aya hai, sab ghar walay khush hain.",,,yes
 7,2,Mera result boht acha aya poori family khush hai,poori family,سب گھر,no
 7,3,"Mera result bohot acha Aya hai , sab Ghar wale Khush hain",,,yes
-7,4,Mera result bohat acha aya hai. Sab ghar waly bohat khush hain.,,,yes
+7,4,Mera result bohat acha aya hai. Sab ghar waly bohat khush hain.,,,no
 7,5,"mera result bohat acha aaya hai, sab ghar walay khush hain.",,,yes
 7,6,"mera result boht acha aya hai, sab gharwalay khush hain",,,yes
 7,7,"Mera result bohot acha he, sab Ghar walaay khush hein",,,yes
 7,8,"Mera result bohot acha aya hai , sab ghar walay khush hein",,,yes
-7,9,"Mera result boht acha aya ha, sb ghr waly boht khush hain.",,,yes
+7,9,"Mera result boht acha aya ha, sb ghr waly boht khush hain.",,,no
 7,10,mera result bht acha aya hai and meray ghar wali bhi bht khush hain,and,سب,no
 7,11,"Mera result bohut acha aya hai, sub ghar wale khush hain",,,yes
 7,12,"meira result bohat acha aya hai, sab ghar walay khush hain.",,,yes
@@ -120,7 +120,7 @@ sentence_id,writer_id,text,unusual_words,missing_words,same_words
 8,7,"Is ne mujhbse jhoot kyu bola, bohot dukh hua",,,yes
 8,8,"Iss nay mujh say jhoot kyu bola , bohot dukh how",,,yes
 8,9,"Usny mujhsy jhoot kyu bola, boht dukh huwa",,,yes
-8,10,"Is nai mujh say jhoot kyun bola hai, mujhey bht dukh hoa",,,yes
+8,10,"Is nai mujh say jhoot kyun bola hai, mujhey bht dukh hoa",,,no
 8,11,"Us ne mere se jhoot kyun bola, bohut dukh hua",mere,مجھ,no
 8,12,"es nai mujh sai jhoot kuin bola, bohat dukh huwa.",,,yes
 8,13,"Is nay mujh sa jhoot kiu bola, bohat dukh hoa.",,,yes
@@ -133,7 +133,7 @@ sentence_id,writer_id,text,unusual_words,missing_words,same_words
 9,4,Teacher ny kaha hai k assignment monday tak jama karwani hai.,monday,پیر,no
 9,5,teacher ne kaha ke assignment peer tak jama karwani hai.,,,yes
 9,6,teacher ne kaha hai ke assignment monday tak jama kerwani hai,monday,پیر,no
-9,7,Teacher ne kaha ke assignment paper tak jama karwani he,,,yes
+9,7,Teacher ne kaha ke assignment paper tak jama karwani he,,,no
 9,8,Teacher nay kaha hai k assignment peer tk jama karwani hai,,,yes
 9,9,Teacher ny kaha assignment peer tk jama krwani han,,,yes
 9,10,teacher nai kaha hai kai kaam monday tuk submit krwana hai,kaam monday,پیر جمع,no
@@ -158,7 +158,7 @@ sentence_id,writer_id,text,unusual_words,missing_words,same_words
 10,13,"Zindagi bohat khubsurat hay, bas khush rehna chahiye.",,,yes
 10,14,zindagi bohat khubsurat hai bas khush rehna chaiye,,,yes
 10,15,Zindagi achi hai bs khush rehna chahiey,,بہت خوبصورت,no
-10,16,"Zindagi boht khoobsoorar hai, Khush rehna chahiye",,,yes
+10,16,"Zindagi boht khoobsoorar hai, Khush rehna chahiye",,,no
 11,1,internet itna slow hai ke kuch bhi nhi chal raha.,,,yes
 11,2,Internet itna slow hai kuch bhi nhi chal rha,,,yes
 11,3,Internet itna slow hai ke Kuch bhe nahi chal raha,,,yes
@@ -185,7 +185,7 @@ sentence_id,writer_id,text,unusual_words,missing_words,same_words
 12,8,Ye kitaab maiz par kis nay rakhi hai,,,yes
 12,9,Yeh kitaab maiz par kisny rakhi ha?,,,yes
 12,10,yai book kis nai table pr rakhi hai?,book,میز,no
-12,11,Ye kitaab mez pe kis ne rakhi hai,,پر,no
+12,11,Ye kitaab mez pe kis ne rakhi hai,,پر,yes
 12,12,yay book table par kis nai rakhi hai.,book,میز,no
 12,13,Yeh book table par kis nay rakhi?,book,میز,no
 12,14,ye book table py kisny rakhi hai,book,میز پر,no
@@ -197,7 +197,7 @@ sentence_id,writer_id,text,unusual_words,missing_words,same_words
 13,4,"Ye film mujhy bohat pasand ai, kahani kamal thi.",,,yes
 13,5,"ye film mujhe bohat pasand aayi, kahani kamaal ki thi.",,,yes
 13,6,"ye film mujhe boht pasand ayi, ye kahani kamal ki thi.",,,yes
-13,7,"Ye Kalam mujhe bohot Pasand ayi, Kahani Kamal ki thi",,,yes
+13,7,"Ye Kalam mujhe bohot Pasand ayi, Kahani Kamal ki thi",,,no
 13,8,"Ye film mujhay bohot pasand aye , kahani kamal ki thi",,,yes
 13,9,"Yeh film mujhy boht pasnd aayi, kahani kamal ki th.",,,yes
 13,10,"Mujhey yai movie bht achi lagi, is ki story itnay mazay ki thi",lagi story mazay,فلم پسند کمال,no
@@ -281,11 +281,11 @@ sentence_id,writer_id,text,unusual_words,missing_words,same_words
 18,8,Nani ka ghar hamre ghar k pas hi hai,,,yes
 18,9,Nani ka ghar hamary ghr k pas he ha,,,yes
 18,10,nano ka ghar humaray ghar kai kareeb hi hai,kareeb,پاس,no
-18,11,Nani ka ghar humare ghat ke pass hi hai,ghat,,no
+18,11,Nani ka ghar humare ghat ke pass hi hai,ghat,,yes
 18,12,nano ka ghar humaray ghar kai paas hi hai.,,,yes
 18,13,Nani ka ghar humary ghar ka pas hi hay.,,,yes
 18,14,nani ka ghar hamary ghar k pas hai,,,yes
-18,15,Nani ka ghar hamarey paas ee hai,,,yes
+18,15,Nani ka ghar hamarey paas ee hai,,,no
 18,16,Nani ka Ghar hmarai Ghar Kai paas hi hai,,,yes
 19,1,"naya cafe bohat acha hai, wahan ki coffee insane hai.",insane,لاجواب,no
 19,2,Naya cafe bohat acha hai udher ki coffee bhi kamal hai,udher kamal,لاجواب,no
@@ -298,8 +298,8 @@ sentence_id,writer_id,text,unusual_words,missing_words,same_words
 19,9,"Naya cafe boht acha ha, wahan ki coffee lajawab hai",,,yes
 19,10,"naya cafe itna acha hai, unki coffee is so yum",itna,بہت لاجواب,no
 19,11,Naya cafe bohut acha hai wahan ki coffee lajawab hai,,,yes
-19,12,naya kai bohat acha hai aur wahan ki coffe bohat lajawab hai.,,,yes
-19,13,"New cafe bohat acha hai, wahan coffee la jawab hai.",,,yes
+19,12,naya kai bohat acha hai aur wahan ki coffe bohat lajawab hai.,,,no
+19,13,"New cafe bohat acha hai, wahan coffee la jawab hai.",,,no
 19,14,new cafe bohat acha hai wahan ki cofee fit hai,fit,لاجواب,no
 19,15,New cafe acha hai coffee bhi achi hai,,بہت لاجواب,no
 19,16,"Naya cafe boht acha hai, waha ki coffee lajawab hai.",,,yes
@@ -318,9 +318,9 @@ sentence_id,writer_id,text,unusual_words,missing_words,same_words
 20,13,"Wo kabhi time par nahi ata, mujhe bilkul pasand nahi.",time,وقت,no
 20,14,wo kabi time py nai ata muje bilkul psnd nai,time,وقت پر,no
 20,15,Wo kabhi time pr nahi ata mujhey bht bura lagta hai,time bht bura lagta,وقت بالکل پسند,no
-20,16,"Wo kabhi waqt pai nhi ata, mujhe bilkul Pasand nhi",,پر,no
+20,16,"Wo kabhi waqt pai nhi ata, mujhe bilkul Pasand nhi",,پر,yes
 21,1,mein ne tumhein link whatsapp per send kardiya hai.,send kardiya,بھیج,no
-21,2,Maine link whatsapp per bhej dia hai,,,yes
+21,2,Maine link whatsapp per bhej dia hai,,,no
 21,3,Mene tumhay link Whatsapp par Bhej diya hai,,,yes
 21,4,Mainy tumhy link whatsapp par bheja hai.,,,yes
 21,5,mein ne tumhain link whatsapp par bhej dia hai.,,,yes
@@ -332,7 +332,7 @@ sentence_id,writer_id,text,unusual_words,missing_words,same_words
 21,11,Mein ne tumhe link whatsapp par bhej diya hai,,,yes
 21,12,mein nai thumhai link whatsapp par baijh diya hai.,,,yes
 21,13,Main na tumhe link whatsapp par bhyj dia hai.,,,yes
-21,14,mainy tumy link whatsapp py bhej diya hai,,پر,no
+21,14,mainy tumy link whatsapp py bhej diya hai,,پر,yes
 21,15,Mei link send krta whatsapp pr,send krta,تمہیں بھیج,no
 21,16,Mai nai Tumhe link Whatsapp par bhej diya hai,,,yes
 22,1,baarish ke baad mausum bohat pyaara hogya hai.,,,yes
@@ -352,7 +352,7 @@ sentence_id,writer_id,text,unusual_words,missing_words,same_words
 22,15,Mausam acha hogya barish k baad,,بہت پیارا,no
 22,16,Barish Kai Baad mausam boht pyara hogya hai,,,yes
 23,1,"paper bohat mushkil tha, mujhe kuch samajh nhi aya.",,,yes
-23,2,Paper bohat mushkil tha kuch samajh nhi aya,,,yes
+23,2,Paper bohat mushkil tha kuch samajh nhi aya,,,no
 23,3,"Paper bohot mushkil tha ,mujhay Kuch samajh nahi aya",,,yes
 23,4,"Paper bohat mushkil tha, mujhy kuch samjh nahi aya.",,,yes
 23,5,"paper bohat mushkik tha, mujhe kuch samajh nahi aaya.",,,yes
@@ -414,7 +414,7 @@ sentence_id,writer_id,text,unusual_words,missing_words,same_words
 26,13,Gali main itna gand hai kah chalna bhi mushkil hai.,,,yes
 26,14,gali me itna gand hai k walk krna mushkil,walk krna,چلنا,no
 26,15,Gali mei bht gand hai bahr na jana,bht bahr jana,اتنا چلنا مشکل,no
-26,16,Gali mak itna gnd hai Kai chlna bhi mushkil hai,,میں,no
+26,16,Gali mak itna gnd hai Kai chlna bhi mushkil hai,,میں,yes
 27,1,library saturday ke din 5 bajay band hoti hai.,saturday,ہفتے,no
 27,2,Library saturday wale din 5 baje band ho jati,saturday jati,ہفتے,no
 27,3,Library haftay Kay din 5 baje band Hoti hai,,,yes
@@ -430,7 +430,7 @@ sentence_id,writer_id,text,unusual_words,missing_words,same_words
 27,13,Library haftay ka din 5 bajy band hoti hai.,,,yes
 27,14,Library saturday ko 5 bajay band hoti hai,saturday,ہفتے دن,no
 27,15,Library saturday ko 5 bjey band hoti hai,saturday,ہفتے دن,no
-27,16,Librarian haftai Kai din 5 bajai bn hota hai,,,yes
+27,16,Librarian haftai Kai din 5 bajai bn hota hai,,,no
 28,1,bachay park mein khel kar bohat khush horhe hain.,park,باغ,no
 28,2,Bachay park main khel kr bohat khush ho rhe the,park,باغ,no
 28,3,Bachay Bagh Mai khail kar bohot Khush ho rahay hain,,,yes
@@ -438,7 +438,7 @@ sentence_id,writer_id,text,unusual_words,missing_words,same_words
 28,5,bachay baagh mein khel kar bohat khush ho rahay hain.,,,yes
 28,6,bachey bagh mai khel ker boht khush ho rahey hain.,,,yes
 28,7,Bachay baagh mein khel kar bohot khush ho rahay hein,,,yes
-28,8,Bache baagh mai khel kar bohot khudh ho rahay hein,khudh,خوش,no
+28,8,Bache baagh mai khel kar bohot khudh ho rahay hein,khudh,خوش,yes
 28,9,Bachy baagh ma khel kr boht khush ho rhy hain,,,yes
 28,10,bachay park main khel kr bht khush horahay hain,park,باغ,no
 28,11,Bache baag mein khel kar bohut khush ho rahe hain,,,yes
@@ -496,7 +496,7 @@ sentence_id,writer_id,text,unusual_words,missing_words,same_words
 31,15,Mujh chutti k liey ek email likh do,,,yes
 31,16,Mujhe chuti Kai liye aik email likhdo,,,yes
 32,1,iss ka easy words mein meaning samjhado.,words,الفاظ مطلب,no
-32,2,Iska easy lafzon main matlab samjha do,,,yes
+32,2,Iska easy lafzon main matlab samjha do,,,no
 32,3,Iss ka assan alfaaz Mai matlb samjha do,,,yes
 32,4,Iss ka asaan alfaaz ma matlab samjha do.,,,yes
 32,5,is ka aasaan alfaz mein matlab samjha do.,,,yes
@@ -504,7 +504,7 @@ sentence_id,writer_id,text,unusual_words,missing_words,same_words
 32,7,Is ka asaan alfaaz mein Matlab samjha do,,,yes
 32,8,Iss k asaan ilfaaz mai matlab samjha do,,,yes
 32,9,iska asaan alfaaz ma matlab smjha do,,,yes
-32,10,mujhey asaan lafzon main iska matlab samjha do,,,yes
+32,10,mujhey asaan lafzon main iska matlab samjha do,,,no
 32,11,Is ka asaan alfaaz mein matlab samaja do,,,yes
 32,12,es ka easy words mein mathlab samjha do.,words,الفاظ,no
 32,13,Is ka asaan alfaaz ma matlab samjha dou.,,,yes
@@ -516,7 +516,7 @@ sentence_id,writer_id,text,unusual_words,missing_words,same_words
 33,3,Iss paragraph ka chhota sa khulasa bana do,,,yes
 33,4,Is paragraph ka chotay sa khulasa bana do.,,,yes
 33,5,is paragraph ka chhota sa khulasa bana do.,,,yes
-33,6,iss paragraph ka chora sa khulasa bana do.,chora,چھوٹا,no
+33,6,iss paragraph ka chora sa khulasa bana do.,chora,چھوٹا,yes
 33,7,Is paragraph ka chota sa khulasa bana do,,,yes
 33,8,Iss paragraph ka chota sa khulasa bana do,,,yes
 33,9,Is paragraph ka chota sa khulasa bna do,,,yes
@@ -555,7 +555,7 @@ sentence_id,writer_id,text,unusual_words,missing_words,same_words
 35,10,"yai code kyun nhi chal raha, mujhey theek kr do",mujhey,,no
 35,11,Ye code kyun nai chal raha? theek ker do,,,yes
 35,12,"yay kuin nahi chal raha, theek kardo.",,,yes
-35,13,"Yah code kiu nahe cahl raha, theek kar dou.",cahl,چل,no
+35,13,"Yah code kiu nahe cahl raha, theek kar dou.",cahl,چل,yes
 35,14,Ye code kyun nai chalra theek krdo,,,yes
 35,15,Ye code kyn nahi chal raha,,ٹھیک کر,no
 35,16,"Yai code kyu nhi chal rha, theek kr do.",,,yes
@@ -569,8 +569,8 @@ sentence_id,writer_id,text,unusual_words,missing_words,same_words
 36,8,Raat k khaane k liyay koi asaan tarqeeb batao,,,yes
 36,9,Raat k khany k lye koi asan tarqeeb btao,,,yes
 36,10,raat kai khanay kai liyay koi asaan option batao,option,ترکیب,no
-36,11,Raat ke khane ke liye koyi asaam terkeeb batao,asaam,آسان,no
-36,12,raat kai khanay kai liye koi asaan thareeka batao.,,,yes
+36,11,Raat ke khane ke liye koyi asaam terkeeb batao,asaam,آسان,yes
+36,12,raat kai khanay kai liye koi asaan thareeka batao.,,,no
 36,13,Raat ka khany ka liye koi asaan tarkeeb btao.,,,yes
 36,14,Raat k dinner k liye koi simple recipe bta do,dinner simple recipe,آسان ترکیب,no
 36,15,Raat k khaney k liey koi asan recipe batao,recipe,ترکیب,no

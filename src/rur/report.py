@@ -42,6 +42,10 @@ def _cell(row, metric: str, signed: bool = False) -> str:
     return f"{_number(row.estimate, metric, signed)} ({_number(row.low, metric, signed)} to {_number(row.high, metric, signed)})"
 
 
+def intervals_overlap(a, b) -> bool:
+    return a.low <= b.high and b.low <= a.high
+
+
 def _table(header: list[str], rows: list[list[str]]) -> str:
     lines = ["| " + " | ".join(header) + " |", "| " + " | ".join("---" for _ in header) + " |"]
     lines += ["| " + " | ".join(r) + " |" for r in rows]
@@ -81,15 +85,20 @@ def render(tables: Path, figures: str = "results/figures") -> str:
         low, high = _number(min(values), metric), _number(max(values), metric)
         return low if low == high else f"between {low} and {high}"
 
+    has_urdu = _get(summary, models[0], "retrieval_ur_to_en") is not None
+    urdu = f" (from Urdu script: {spread('retrieval_ur_to_en')})" if has_urdu else ""
+    fewest, most = info["min_writers_per_sentence"], info["max_writers_per_sentence"]
+    writers = fewest if fewest == most else f"{fewest} to {most}"
+
     out = [START, "", "## Results", ""]
     out.append(
         f"**Main result.** Over {info['sentences']} sentences typed by {info['writers']} writers, "
-        f"the {len(models)} model(s) matched a Roman Urdu spelling to the correct English sentence "
-        f"{spread('retrieval_roman_to_en')} of the time, and gave two writers' spellings of the same "
+        f"{'the model' if len(models) == 1 else f'{len(models)} models'} matched a Roman Urdu spelling to the correct English sentence "
+        f"{spread('retrieval_roman_to_en')} of the time{urdu}, and gave two writers' spellings of the same "
         f"sentence different sentiment labels in {spread('flip_rate')} of writer pairs."
     )
-    out += ["", f"Data file: `{info['data_file']}`. Each sentence has {info['min_writers_per_sentence']} to "
-            f"{info['max_writers_per_sentence']} writers. Every number below is an estimate followed by its 95% "
+    out += ["", f"Data file: `{info['data_file']}`. Each sentence has {writers} writers. "
+            f"Every number below is an estimate followed by its 95% "
             f"bootstrap interval ({info['bootstrap_resamples']} resamples of sentences, seed {info['seed']}).", ""]
 
     out += ["### E1 Tokenisation", "", f"![Tokens per word by script]({figures}/e1_tokens_per_word.png)", ""]
@@ -138,12 +147,16 @@ def render(tables: Path, figures: str = "results/figures") -> str:
     if len(models) > 1:
         out += ["### Are the models distinguishable?", "",
                 "Each row is model A minus model B on the same resampled sentences. "
-                "If the interval includes 0, the two models are not distinguishable on this data.", ""]
+                "Two models are called distinguishable only if that interval excludes 0 and their separate intervals "
+                "in the tables above do not overlap.", ""]
         rows = []
         for d in differences.itertuples():
-            verdict = "yes" if (d.low > 0 or d.high < 0) else "no"
-            rows.append([METRIC_NAMES.get(d.metric, d.metric), f"{d.model_a} minus {d.model_b}", _cell(d, d.metric, signed=True), verdict])
-        out += [_table(["Metric", "Comparison", "Difference", "Distinguishable"], rows), ""]
+            overlap = intervals_overlap(_get(summary, d.model_a, d.metric), _get(summary, d.model_b, d.metric))
+            excludes_zero = d.low > 0 or d.high < 0
+            verdict = "yes" if excludes_zero and not overlap else "no"
+            rows.append([METRIC_NAMES.get(d.metric, d.metric), f"{d.model_a} minus {d.model_b}", _cell(d, d.metric, signed=True),
+                         "yes" if excludes_zero else "no", "yes" if overlap else "no", verdict])
+        out += [_table(["Metric", "Comparison", "Difference", "Excludes 0", "Separate intervals overlap", "Distinguishable"], rows), ""]
 
     out += ["### E4 Does normalising spelling help?", "", f"![Effect of normalisation]({figures}/e4_normalisation.png)", ""]
     out += [f"The normaliser merged spellings using sound rules"
