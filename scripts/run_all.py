@@ -21,7 +21,7 @@ from pathlib import Path
 import pandas as pd
 
 from rur import SEED
-from rur import consistency, plots, report, stability, tokenise
+from rur import consistency, plots, report, stability, tokenise, wording
 from rur.data import load_parallel, writers_per_sentence
 from rur.embed import MODELS, ModelSpec, embed
 from rur.normalise import Normaliser, load_variant_lookup, plain
@@ -50,8 +50,12 @@ def counts(model: str, condition: str, metric: str, table: pd.DataFrame, num, de
     )
 
 
-def run_model(spec: ModelSpec, df: pd.DataFrame, rusad: pd.DataFrame, conditions: dict) -> tuple[list, list]:
-    """Run E1 to E4 for one model. Returns per-sentence counts and RUSAD hold-out scores."""
+def run_model(spec: ModelSpec, df: pd.DataFrame, rusad: pd.DataFrame, conditions: dict, same_words=None) -> tuple[list, list]:
+    """Run E1 to E4 for one model. Returns per-sentence counts and RUSAD hold-out scores.
+
+    `same_words` marks the answers that kept the sentence's words (see wording.py).
+    If given, E2 and E3 are also counted on those answers alone.
+    """
     name, parts, holdout = spec.name, [], []
     scripts = set(df["script"])
     has_urdu = df.loc[df["script"] == "ur", "sentence_id"].nunique() == df["sentence_id"].nunique()
@@ -105,6 +109,15 @@ def run_model(spec: ModelSpec, df: pd.DataFrame, rusad: pd.DataFrame, conditions
         for script in sorted(scripts) if condition == "raw" else ["roman"]:
             right = consistency.accuracy_counts(df, predicted, script)
             parts.append(counts(name, condition, f"accuracy_{script}", right, "correct", "rows"))
+
+        if condition == "raw" and same_words is not None:
+            kept, mask = df[same_words], same_words.to_numpy()
+            gap = stability.similarity_gap(kept, vectors[mask])
+            parts.append(counts(name, "same_words", "similarity_gap", gap, (gap["same"] - gap["different"]).to_numpy()))
+            found = stability.retrieval(kept, vectors[mask], "roman", "en")
+            parts.append(counts(name, "same_words", "retrieval_roman_to_en", found, "correct", "queries"))
+            flips = consistency.flip_counts(kept, predicted[mask])
+            parts.append(counts(name, "same_words", "flip_rate", flips, "flips", "pairs"))
 
     return parts, holdout
 
@@ -162,6 +175,9 @@ def main() -> None:
     if writers.min() < TARGET_WRITERS:
         print(f"note: some sentences have fewer than {TARGET_WRITERS} writers (minimum {writers.min()})")
 
+    wording_file = args.data.with_name("wording.csv")
+    same_words = wording.same_words_mask(df, wording_file) if wording_file.exists() else None
+
     rusad = consistency.load_rusad()
     lookup = load_variant_lookup(LOOKUP_FILE) if LOOKUP_FILE.exists() else {}
     roman_texts = df.loc[df["script"] == "roman", "text"]
@@ -171,7 +187,7 @@ def main() -> None:
     parts, holdout = [], []
     for model in args.models:
         print(f"running {model} ...")
-        model_parts, model_holdout = run_model(MODELS[model], df, rusad, conditions)
+        model_parts, model_holdout = run_model(MODELS[model], df, rusad, conditions, same_words)
         parts += model_parts
         holdout += model_holdout
 
@@ -188,6 +204,8 @@ def main() -> None:
             "seed": SEED,
             "bootstrap_resamples": N_BOOT,
             "rusad_reviews": len(rusad),
+            "answers": int((df["script"] == "roman").sum()),
+            "answers_with_changed_words": "not checked" if same_words is None else int((~same_words).sum()),
             "variant_lookup_used": "yes" if lookup else "no",
             "abbreviations_redirected": len(normaliser.redirect),
         },

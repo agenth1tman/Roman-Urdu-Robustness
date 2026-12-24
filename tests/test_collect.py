@@ -73,6 +73,13 @@ def test_suspicious_length_is_kept_but_reported(sentences):
     assert "check it" in notes[0]
 
 
+def test_someone_replying_instead_of_typing_is_left_out(sentences):
+    table, notes = convert_responses(export((CONSENT_YES, "Han", "Ok"), GOOD_1), sentences)
+    assert "Han" not in table["text"].tolist()
+    assert table["writer_id"].max() == 1
+    assert "2 of 2 answers" in notes[0]
+
+
 def test_changed_sentence_is_refused(sentences):
     sentences.loc[0, "ur"] = "کل بہت اچھا دن تھا۔"
     with pytest.raises(DataError, match="not the sentence people were shown"):

@@ -1,0 +1,577 @@
+sentence_id,writer_id,text,unusual_words,missing_words,same_words
+1,1,"aaj ka match bohat zabardast tha, humari team jeet gayi.",,,yes
+1,2,Aaj ka match bohat acha tha humari team jeet gyi,,زبردست,no
+1,3,AJ ka match bohot zabardast thaa hamari teem Jeet gai,,,yes
+1,4,Aj ka match bohat zabardast tha. Humari team jeet hai.,,,yes
+1,5,"aaj ka match bohat zabardast tha, hamari team jeet gayi.",,,yes
+1,6,"aj ka math boht zabardast tha, humari team jeet gayi.",math,میچ,no
+1,7,"Aaj ka match bohot zabardastbtha, humari team Jeet gayi",,,yes
+1,8,"Aaj ka match bohot zabardast tha , hamari team jeet gai",,,yes
+1,9,"Aj ka match boht zabardast tha, hamari team jeet gayi.",,,yes
+1,10,"Aaj ka match was amazing, humari team jeet gayi.",amazing,بہت زبردست,no
+1,11,"Aj ka match bohut zaberdast tha, humari team jeet gayi",,,yes
+1,12,"Aj ka match bohat zabardast tha, humari team jheet gai.",,,yes
+1,13,"Aj kal ka match bohat zabardast tha, humari team jeet gai.",kal,,no
+1,14,Aj ka match bohat zabrdast tha hamari team jeet gai,,,yes
+1,15,Aaj ka match acha tha ham jeet gaye,,بہت زبردست ہماری,no
+1,16,"Aj ka march boht zabardasti tha, hmari team Jeet gyi.",,,yes
+2,1,mujhe raat bhar neend nhi ayi aur sar mein dard raha.,,,yes
+2,2,mujhe sari raat neend nhi ayi aur ab sar dard kr rha,kr,بھر میں,no
+2,3,Mujhay Raat bhar neend nahi ati or sar Mai Dard hai,,,yes
+2,4,Mujhy raat bhar nend nahi ai or sar ma dard hai.,,,yes
+2,5,mujhe raat bhar neend nahi ayi aur sar mein dard hai.,,,yes
+2,6,mujhe raat bhar neend nahi ayi aur sar mai dard hai.,,,yes
+2,7,Mujhe raat bhar neend nahi Aayi aur sar mein dard he,,,yes
+2,8,Mujhay raat bhar neend nhi aye aur sarr mai dard hai.,,,yes
+2,9,Mujhy raat bhar nend nhe aayi aur sar main dard hai,,,yes
+2,10,Mujhey poori raat neend nhi ayi isi liyay sar main bht dard horahi hai,poori bht,بھر,no
+2,11,Mujhe raat baar neend nai aayi aur sar mein dard tha,,,yes
+2,12,Mujhay raat bhar neend nahi ai aur sar mein dard hai.,,,yes
+2,13,Mujhe raat bhar neend nahi ai aur sir ma dard hay.,,,yes
+2,14,Muje raat bhar neend ni ayi or sir me dard hai,,,yes
+2,15,"Mujh raat neend nahi aayi, ser dard ki waja se",,بھر میں,no
+2,16,Mujhe raat Bhar neend ni ayi aur sar Mai Dard hai,,,yes
+3,1,kal ki class kitnay bajay shuru hogi?,,,yes
+3,2,kal class kitne baje hai?,,شروع,no
+3,3,Kal ke class Kitne baje Shuru ho ge,,,yes
+3,4,Kal ki class kitny bajy shuru hogi?,,,yes
+3,5,kal ki class kitnay bajay shuru ho gi?,,,yes
+3,6,kal ki class kitney baje shuru hogi?,,,yes
+3,7,Kal ki class kitne bajay shuru hogi?,,,yes
+3,8,Kal ki class kitnay baje shuru hoye gi,,,yes
+3,9,Kal ki class kitny bjy shuru ho g?,,,yes
+3,10,kul ki class kis time shuru hogi?,time,کتنے بجے,no
+3,11,Kal ki class kitne baje shuru ho gi,,,yes
+3,12,kal ki class kithnay bajay shuru ho gi.,,,yes
+3,13,Kal ki class kitnay bahy shuru hogi?,,بجے,no
+3,14,Kal ki class kitny bajy shuru hogi,,,yes
+3,15,Kal class kitney bajey hai?,,شروع,no
+3,16,Kal ki class kitnai bajai shuru hogi?,,,yes
+4,1,ammi ke haath ka khana humesha bohat acha hota hai.,,,yes
+4,2,mama k haath ka khaana hamesha bara acha hota,bara,بہت,no
+4,3,Ami ke hath ka Khana hamaisha bohot acha hota hai,,,yes
+4,4,Ami k hath ka khana hmesha bohat acha hota hai.,,,yes
+4,5,ammi ke haath ka khana hamesha bohat acha hota hai.,,,yes
+4,6,ami ke hath ka khana humesha boht acha hota hai.,,,yes
+4,7,Ammi ke haath ka Khana hamesha acha hota he,,بہت,no
+4,8,Ammi k haath ka khana hamesha bohot acha acha hota hai,,,yes
+4,9,Ammi k hath ka khana hamesha boht acha hota hai,,,yes
+4,10,I love mama kai hath ka khana,,ہمیشہ بہت,no
+4,11,Ammi ke hath ka khana himesha bohut acha hota hai,,,yes
+4,12,Ammi kai haath ka khana humaisha bohat acha hota hai.,,,yes
+4,13,Ammi ka hath ka khana humesha bohat acha hota hy.,,,yes
+4,14,Ami k hath ka khana hamesha bohat acha hota hai,,,yes
+4,15,Mama ke hath ka khana bht ala hota hai,,ہمیشہ,no
+4,16,Ammi Kai hath ka Khana hamesha boht acha hota hai,,,yes
+5,1,"mera phone phir kharab hogaya hai, bohat ghussa araha hai.",,,yes
+5,2,mera phone phir khrab hogya bara gussa aa rha,bara,بہت,no
+5,3,"Mera phone phir kharab ho gaya hai , bohot gussa araha hai",,,yes
+5,4,Mera phone phir kharab hogaya hai. Bohat gusa aa raha hai.,,,yes
+5,5,"mera phone phir kharab ho gaya hai, bohat ghusa aa raha hai.",,,yes
+5,6,"mera phone phir kharab ho gaya hai, bohat ghusa arha hai.",,,yes
+5,7,"Mera phone phir kharab ho gya he, bohot ghussa aa rha he",,,yes
+5,8,"Mera phone phir kharab ho gaya hai , bohot ghussa araha hai",,,yes
+5,9,"Mera phone phr khrab ho gya hai, bkht ghussa aa rha ha",,,yes
+5,10,"mujhey bht gussa araha hai, mera phone phirsay khraab hogaya hai",mujhey,,no
+5,11,"Mera phone phir kharab ho gaya hai, bohut gussa araha hai",,,yes
+5,12,"meira phone phir kharab ho gaya, bohat ghusa araha hai.",,,yes
+5,13,"Mera phone phir kharab ho gaya hy, bohat gussa a raha hy.",,,yes
+5,14,mera phone phir khrab hogya hai bohat gussa ara hai,,,yes
+5,15,Mera phone phir kharab hogya bht gussa arha,,,yes
+5,16,"Mera phone phir khrab hogya hai, boht gussa arha hai",,,yes
+6,1,woh kal apne bhai ke saath bazaar gaya tha.,,,yes
+6,2,wo kal apne bhai k saath market gyi thi,market,بازار,no
+6,3,Wo Kal apne bhai ke Sath Bazar gaya tha,,,yes
+6,4,Wo kal apny bhai k sath bazaar gya tha.,,,yes
+6,5,woh kal apnay bhai ke saath bazaar gaya tha.,,,yes
+6,6,woh kal apney bhai ke sath bazar gaya tha.,,,yes
+6,7,Wo Kal Apne Bhai ke Sath bazaar gya tha,,,yes
+6,8,Wo kal apnay bhai k saath bahar gaya tha,,,yes
+6,9,Wo kal apny bhai k sth bazar gya tha.,,,yes
+6,10,wo kul apnai bhai kai sath market gaya tha,market,بازار,no
+6,11,Wo kal apne bhai ke sath bazaar gaya tha,,,yes
+6,12,wo kal apni bhai kai saath bazaar gaya tha.,,,yes
+6,13,Woh kal apny bhai ka sath bazar gaya tha.,,,yes
+6,14,wo kal apny bhai k sath bazar gya tha,,,yes
+6,15,Wo kal apney bhai k sth bazar gya,,,yes
+6,16,Wo Kal apnai Bhai Kai sath Bazar gya tha.,,,yes
+7,1,"mera result bohat acha aya hai, sab ghar walay khush hain.",,,yes
+7,2,Mera result boht acha aya poori family khush hai,poori family,سب گھر,no
+7,3,"Mera result bohot acha Aya hai , sab Ghar wale Khush hain",,,yes
+7,4,Mera result bohat acha aya hai. Sab ghar waly bohat khush hain.,,,yes
+7,5,"mera result bohat acha aaya hai, sab ghar walay khush hain.",,,yes
+7,6,"mera result boht acha aya hai, sab gharwalay khush hain",,,yes
+7,7,"Mera result bohot acha he, sab Ghar walaay khush hein",,,yes
+7,8,"Mera result bohot acha aya hai , sab ghar walay khush hein",,,yes
+7,9,"Mera result boht acha aya ha, sb ghr waly boht khush hain.",,,yes
+7,10,mera result bht acha aya hai and meray ghar wali bhi bht khush hain,and,سب,no
+7,11,"Mera result bohut acha aya hai, sub ghar wale khush hain",,,yes
+7,12,"meira result bohat acha aya hai, sab ghar walay khush hain.",,,yes
+7,13,"Mera result bohat acha aya hy, sab ghar waly khush hyn.",,,yes
+7,14,mera result bohat acha aya hai sab ghar walay khush hain,,,yes
+7,15,Mera result acha aya sab khush hain,,بہت گھر,no
+7,16,"Mera rizlt boht acha aya, sab Ghar walai Khush hai.",,,yes
+8,1,"uss ne mujh se jhoot kyun bola, bohat dukh hua.",,,yes
+8,2,Uss ne mujhse jhoot kiun bola bohat afsos hua,afsos,دکھ,no
+8,3,"Issne mujh say jhoot kiun bola ,bohot dukh hua",,,yes
+8,4,"Usny mujhsy jhoot kyu bola, bohat dukh howa.",,,yes
+8,5,"us ne mujh sai jhoot kiun bola, bohat dukh hua.",,,yes
+8,6,"uss ne mujhse jhoot kyun bola, boht dukh hua.",,,yes
+8,7,"Is ne mujhbse jhoot kyu bola, bohot dukh hua",,,yes
+8,8,"Iss nay mujh say jhoot kyu bola , bohot dukh how",,,yes
+8,9,"Usny mujhsy jhoot kyu bola, boht dukh huwa",,,yes
+8,10,"Is nai mujh say jhoot kyun bola hai, mujhey bht dukh hoa",,,yes
+8,11,"Us ne mere se jhoot kyun bola, bohut dukh hua",mere,مجھ,no
+8,12,"es nai mujh sai jhoot kuin bola, bohat dukh huwa.",,,yes
+8,13,"Is nay mujh sa jhoot kiu bola, bohat dukh hoa.",,,yes
+8,14,Us ny mujhse jhoot kyu bola bohat dukh hua,,,yes
+8,15,Usney mujh se jhoot bola bht dukh hua,,کیوں,no
+8,16,"Is nai mujhe sai jhoot bola, boht dukh hua",,کیوں,no
+9,1,teacher ne kaha hai ke assignment monday tak submit karwani hai.,monday,پیر جمع,no
+9,2,Teacher ne bola k assignment friday tak submit krani,bola,جمع,no
+9,3,Teacher ne kaha hai ke assignment peer tak jama'a karwani hai,,,yes
+9,4,Teacher ny kaha hai k assignment monday tak jama karwani hai.,monday,پیر,no
+9,5,teacher ne kaha ke assignment peer tak jama karwani hai.,,,yes
+9,6,teacher ne kaha hai ke assignment monday tak jama kerwani hai,monday,پیر,no
+9,7,Teacher ne kaha ke assignment paper tak jama karwani he,,,yes
+9,8,Teacher nay kaha hai k assignment peer tk jama karwani hai,,,yes
+9,9,Teacher ny kaha assignment peer tk jama krwani han,,,yes
+9,10,teacher nai kaha hai kai kaam monday tuk submit krwana hai,kaam monday,پیر جمع,no
+9,11,Teacher ne kaha hai keh assignment peer tak jama kerwani hai,,,yes
+9,12,teacher nai kaha hai keh assignment monday tak jama karwani hai.,monday,پیر,no
+9,13,Teacher nay kaha hay kah assignment monday tak jama karwani hy.,monday,پیر,no
+9,14,teacher ny kaha hai k assignment monday tk submit krwani hai,monday,پیر جمع,no
+9,15,Teacher ne kaha hai k assigment monday tak submit krwani hai,monday,پیر جمع,no
+9,16,Teacher nai kaha hai Kai assignment pair tk Jamma krwani hai,,,yes
+10,1,"zindagi bohat khoobsurat hai, bas khush rehna chahiye.",,,yes
+10,2,Zindagi bohat khoobsurat hai bus khush rehna chahiye,,,yes
+10,3,"Zindagi bohot khubsurat hai,bas Khush rehna chhaye",,,yes
+10,4,"Zindagi bohat khoobsurat hai, bs khush rehna chahiye..",,,yes
+10,5,"zindagi bohat khubsurat hai, bas khush rehna chahiye.",,,yes
+10,6,"zindagi boht khoobsurat hai, bas khush rehna chaiye.",,,yes
+10,7,"Zindagi bohot khoobsoorat he, bas khushhl rehna chaiye",,,yes
+10,8,"Zindagi bohot khubsoorat hai , bas khush rehna chahiyay hai",,,yes
+10,9,"Zindgai boht khoobsurat hai, bs khush rehna chaiye",,,yes
+10,10,"Zindagi itni khubsurat hai, bus insaan ko khush rehna chahiyay",itni insaan,بہت,no
+10,11,"Zindagi bohut khoobsorat hai, bus khush rehna chahiye",,,yes
+10,12,"zindagi bohat khoobsurat hai, bas khush rehna chahiyaye.",,,yes
+10,13,"Zindagi bohat khubsurat hay, bas khush rehna chahiye.",,,yes
+10,14,zindagi bohat khubsurat hai bas khush rehna chaiye,,,yes
+10,15,Zindagi achi hai bs khush rehna chahiey,,بہت خوبصورت,no
+10,16,"Zindagi boht khoobsoorar hai, Khush rehna chahiye",,,yes
+11,1,internet itna slow hai ke kuch bhi nhi chal raha.,,,yes
+11,2,Internet itna slow hai kuch bhi nhi chal rha,,,yes
+11,3,Internet itna slow hai ke Kuch bhe nahi chal raha,,,yes
+11,4,Internet itna slow hai k kuch bhi nahi chal raha.,,,yes
+11,5,internet itna slow hai ke kuch bhi nahi chal raha,,,yes
+11,6,internet itna slow hai ke kuch bhi nahi chal rha.,,,yes
+11,7,Internet itna slow he ke Kuch bhi nahi chal rha,,,yes
+11,8,Internet itna slow hai k kuch bhi nhi chal raha,,,yes
+11,9,Internet itna slow ha k kuch b nhe chal raha.,,,yes
+11,10,aik to yai internet itna slow hai kai kuch bhi nhi chal raha ajeeb,ajeeb,,no
+11,11,Internet itna slow hai ke kuch bhi nai chal raha,,,yes
+11,12,internet ithna slow hai keh kuch bhi nahi chal raha.,,,yes
+11,13,Internet itna slow hy kah kuch bhi nahi chal raha.,,,yes
+11,14,Internet itna slow hai k kuch b nai chalra,,,yes
+11,15,Net bht slow hai kch nahi chal raha,net bht,انٹرنیٹ اتنا,no
+11,16,Internet itna slow hai Kai Kuch bhi nhi chal rha,,,yes
+12,1,ye kitaab table per kis ne rakhi hai?,,میز,no
+12,2,Ye book table per kisne rakhi?,book,میز,no
+12,3,Ye kitab mez par kis ne rakhi hai,,,yes
+12,4,Ye kitab table par kisny rakhi hai?,,میز,no
+12,5,ye kitaab maiz par kis ne rakhi hai?,,,yes
+12,6,ye kitaab table pr kis ne rakhi hai?,,میز,no
+12,7,Ye kitaab maiz par kis ne rakhi he,,,yes
+12,8,Ye kitaab maiz par kis nay rakhi hai,,,yes
+12,9,Yeh kitaab maiz par kisny rakhi ha?,,,yes
+12,10,yai book kis nai table pr rakhi hai?,book,میز,no
+12,11,Ye kitaab mez pe kis ne rakhi hai,,پر,no
+12,12,yay book table par kis nai rakhi hai.,book,میز,no
+12,13,Yeh book table par kis nay rakhi?,book,میز,no
+12,14,ye book table py kisny rakhi hai,book,میز پر,no
+12,15,Ye book table pr kisney rakhi hai,book,میز,no
+12,16,Yai kitab maiz phir kis nai rakhi hai?,,,yes
+13,1,"ye film mujhe bohat pasand ayi, story kamaal ki thi.",story,,no
+13,2,Ye film mujhe bohat pasand ayi story kamal thi,story,کہانی,no
+13,3,"Ye film mujhay bohot Pasand ai , Kahani Kamal ke thee",,,yes
+13,4,"Ye film mujhy bohat pasand ai, kahani kamal thi.",,,yes
+13,5,"ye film mujhe bohat pasand aayi, kahani kamaal ki thi.",,,yes
+13,6,"ye film mujhe boht pasand ayi, ye kahani kamal ki thi.",,,yes
+13,7,"Ye Kalam mujhe bohot Pasand ayi, Kahani Kamal ki thi",,,yes
+13,8,"Ye film mujhay bohot pasand aye , kahani kamal ki thi",,,yes
+13,9,"Yeh film mujhy boht pasnd aayi, kahani kamal ki th.",,,yes
+13,10,"Mujhey yai movie bht achi lagi, is ki story itnay mazay ki thi",lagi story mazay,فلم پسند کمال,no
+13,11,"Ye film mujje bohut pasand aayi, kahani kamaal ki thi",,,yes
+13,12,"yay film mujhay bohat passand ai, kahani kamaal ki thi.",,,yes
+13,13,"Ya movie mujhe bohat pasand ai, story kamal thi.",story,فلم کہانی,no
+13,14,ye movie muje psnd ayi story fit thi,story fit,فلم بہت کہانی کمال,no
+13,15,Ye film mujh achi lagi story achi thi,lagi story,بہت پسند کہانی کمال,no
+13,16,"Yai film mujhe Pasand ayi, Kahani Kamal ki thi",,بہت,no
+14,1,aaj kal har cheez bohat mehngi hogayi hai.,,,yes
+14,2,Aaj kal har cheez bohat mehangi hogyi,,,yes
+14,3,AJ kal har cheez bohot mehengi ho Gai hai,,,yes
+14,4,Ajkal har chez bohat mehngi hogai hai.,,,yes
+14,5,aaj kal har cheez bohat mehengi ho gayi hai.,,,yes
+14,6,aj kal hr cheez boht mehngi hogayi hai.,,,yes
+14,7,Aaj kal har cheez bohot mehengi ho gayi he,,,yes
+14,8,Aaj kal har cheez bohot mehngi ho gai hai,,,yes
+14,9,Ajkl hr chez boht mehngi ho gyi ha,,,yes
+14,10,aj kul har cheez hi bht mehngi hogayi hai,,,yes
+14,11,Aj kal har cheez bohut mehangi ho gayi hai,,,yes
+14,12,aj kal har cheez bohat mehngi ho gai hai.,,,yes
+14,13,Aj kal har cheez bohat mehangi ho gai hai.,,,yes
+14,14,ajkal har cheez bohat expensive hogai hai,expensive,مہنگی,no
+14,15,Aaj kal he ceez ee mehngi hai,ceez,چیز بہت,no
+14,16,Aj Kal har cheez mehngi hogai hai,,بہت,no
+15,1,bus stop yahan se taqreeban 10 minute duur hai.,,,yes
+15,2,Bus stop yahaan se takreeban 10 minute door hai,,,yes
+15,3,Bus stop yaha se taqreban das minute door hai,,,yes
+15,4,Bus stop yahan sy taqreeban 10 minutes dur hai.,,,yes
+15,5,bas stop yahan sai taqreeban das mint door hai.,,,yes
+15,6,bas stop yahan se taqreban 10 minute dur hai.,,,yes
+15,7,Bus stop yahan se taqreeban 10 min door he,,,yes
+15,8,Bus stop yaha say taqreeban das minute dur hai,,,yes
+15,9,Bus stop yahan se taqreeban das mint door hai.,,,yes
+15,10,bus stop yahan say ig 10 minute door hai,,تقریباً,no
+15,11,Bus stop yahan se takriban dus mint dur hai,,,yes
+15,12,bus stop yahan sai almost 10 mint door hai.,almost,تقریباً,no
+15,13,Bus stop yahan sa takreeban das min door hai.,,,yes
+15,14,bus stop yahan sy almost 10 minutes dur hai,almost,تقریباً,no
+15,15,Bus stop yahan se 10 mint door hai,,تقریباً,no
+15,16,Bus stop yaha sai tabreeban 10 mint door hai,,,yes
+16,1,"tum ne meri bohat madad ki, dil se shukriya",,,yes
+16,2,Tum ne meri bohat help ki genuinely thankyou,help genuinely thankyou,مدد دل شکریہ,no
+16,3,"Tum nay bohot madad ke , Dil say shukriya",,میری,no
+16,4,"Tum ny meri bohat madad ki, dil sy shukariya.",,,yes
+16,5,"tum ne meri bohat madad ki, dil sai shukriya.",,,yes
+16,6,"tumney meri boht madad ki, dil se shukriya.",,,yes
+16,7,"Tum ne Meri bohot madad ki, Dil se shukriya",,,yes
+16,8,"Tumne meri bohot madad ki , dil say shukriya",,,yes
+16,9,"Tmny meri boht madad ki, dil sy shukriya",,,yes
+16,10,"Tum nai meri itni help ki hai, dil say shukriya",itni help,بہت مدد,no
+16,11,Tum ne meri bohut madad ki dil se shukriya,,,yes
+16,12,"tum nai meiri bohat help ki, dil sai shukariya",help,مدد,no
+16,13,"Tum na meri bohat madad ki, dil sa shukriya.",,,yes
+16,14,Tm ny meri bohat help ki dil sy thanks,help thanks,مدد شکریہ,no
+16,15,"Tumney meri madad ki, thanks",thanks,بہت دل شکریہ,no
+16,16,"Tum nai Meri madad ki, Dil sai shukriya",,بہت,no
+17,1,driver ne bohat badtameezi ki aur paisay bhi zyada liye.,,,yes
+17,2,Driver ne bohat badtameezi ki aur paise bhi zyada liye,,,yes
+17,3,Director nay bohot battamezi kr or paise bhe zada liye,director,ڈرائیور,no
+17,4,Driver ny bohat bdtameezi ki or paisy bhi zada liye.,,,yes
+17,5,driver ne bohat badtameezi ki aur paise bhi zyada liye.,,,yes
+17,6,driver ne boht badtameezi ki aur paisey bhi zyada liye.,,,yes
+17,7,driver ne bohot badtameezi ki aur pese bhi zyada liye,,,yes
+17,8,Driver nay bohot badtameezi ki aur paisay bhi zyada liyay,,,yes
+17,9,Driver ny boht badtmizi ki or paisy bhi zyada liye,,,yes
+17,10,driver nai itni badtameezi bhi ki or paisay bhi zyada lai liyay,itni,بہت,no
+17,11,Driver ne bohut badtameezi ki aur paise bhi zyada liye,,,yes
+17,12,driver nai bohat batameezi ki aur paisay bhi ziyada liay.,,,yes
+17,13,Driver nay bohat badtamezi ki aur pasy bhi zyada liye.,,,yes
+17,14,driver ny bohaat badtameezi ki or paisy b zyada liye,,,yes
+17,15,Driver bdtmeez tha r paisey bhi ziyada liey,,بہت,no
+17,16,Driver hai boht badtameezi ki aur pasai bhi zyada liye.,,,yes
+18,1,nani ka ghar humaray ghar ke paas hi hai.,,,yes
+18,2,Nano ka ghar humare ghar k paas hi hai,,,yes
+18,3,Nani ka Ghar hamare Ghar ke pass he hai,,,yes
+18,4,Nani ka ghar humary ghar k paas hai.,,,yes
+18,5,nani ka ghar hamaray ghar ke paas hi hai.,,,yes
+18,6,nani ka ghar humarey ghar se pass hi hai.,,,yes
+18,7,Naayi ka Ghar humaaray Ghar ke paas hi he,,,yes
+18,8,Nani ka ghar hamre ghar k pas hi hai,,,yes
+18,9,Nani ka ghar hamary ghr k pas he ha,,,yes
+18,10,nano ka ghar humaray ghar kai kareeb hi hai,kareeb,پاس,no
+18,11,Nani ka ghar humare ghat ke pass hi hai,ghat,,no
+18,12,nano ka ghar humaray ghar kai paas hi hai.,,,yes
+18,13,Nani ka ghar humary ghar ka pas hi hay.,,,yes
+18,14,nani ka ghar hamary ghar k pas hai,,,yes
+18,15,Nani ka ghar hamarey paas ee hai,,,yes
+18,16,Nani ka Ghar hmarai Ghar Kai paas hi hai,,,yes
+19,1,"naya cafe bohat acha hai, wahan ki coffee insane hai.",insane,لاجواب,no
+19,2,Naya cafe bohat acha hai udher ki coffee bhi kamal hai,udher kamal,لاجواب,no
+19,3,Naya cafe bohot acha hai wahan ke coffee lajawab hai,,,yes
+19,4,"Naya cafe bohat acha hai, wahan ki coffee kamal hai.",kamal,لاجواب,no
+19,5,"naya cafe bohat acha hai, wahan ki coffee lajawab hai.",,,yes
+19,6,"naya cafe boht acha hai, wahan ki kaafi lajawab hai.",,,yes
+19,7,"Naya cafe bohot acha he, wahan ki coffee lajawab he",,,yes
+19,8,"Naya cafe bohot acha hai , waha ki coffee laajawab hai",,,yes
+19,9,"Naya cafe boht acha ha, wahan ki coffee lajawab hai",,,yes
+19,10,"naya cafe itna acha hai, unki coffee is so yum",itna,بہت لاجواب,no
+19,11,Naya cafe bohut acha hai wahan ki coffee lajawab hai,,,yes
+19,12,naya kai bohat acha hai aur wahan ki coffe bohat lajawab hai.,,,yes
+19,13,"New cafe bohat acha hai, wahan coffee la jawab hai.",,,yes
+19,14,new cafe bohat acha hai wahan ki cofee fit hai,fit,لاجواب,no
+19,15,New cafe acha hai coffee bhi achi hai,,بہت لاجواب,no
+19,16,"Naya cafe boht acha hai, waha ki coffee lajawab hai.",,,yes
+20,1,"woh kabhi time per nhi ata, mujhe bilkul pasand nhi.",time,وقت,no
+20,2,Wo kabhi time per nhi ata mujhe ye bilkul acha nhi lagta,time lagta,وقت پسند,no
+20,3,"Woh kabhi Waqat par nahi ata , mujhay bilkul Pasand nahi ,",,,yes
+20,4,"Wo kabhi waqt par nahi ata, mujhy bilkul pasand nahi.",,,yes
+20,5,"woh kabhi waqt par nahi aata, mujhe bilkul pasand nahi.",,,yes
+20,6,"woh kabhi waqt pr nahi ata, mujhe bilkul pasand nahi.",,,yes
+20,7,"Wo kabhi waqt par nahi aata, mujhe bilkul Pasand nahi",,,yes
+20,8,"Wo kabhi waqt par nhi ata , mujhay bilkul pasand nhi",,,yes
+20,9,"Wo kabhi waqt par nhe ata, mjhy bilkul pasnd nhe",,,yes
+20,10,Wo kabhi time pr nhi ata isi liyay mujhey bilkul pasand nhi,time,وقت,no
+20,11,Wo kabhi waqt par nai ata mujhe bilkul pasand nai,,,yes
+20,12,"wo kabhi time par nahi ata, mujhay bilkul passand nai.",time,وقت,no
+20,13,"Wo kabhi time par nahi ata, mujhe bilkul pasand nahi.",time,وقت,no
+20,14,wo kabi time py nai ata muje bilkul psnd nai,time,وقت پر,no
+20,15,Wo kabhi time pr nahi ata mujhey bht bura lagta hai,time bht bura lagta,وقت بالکل پسند,no
+20,16,"Wo kabhi waqt pai nhi ata, mujhe bilkul Pasand nhi",,پر,no
+21,1,mein ne tumhein link whatsapp per send kardiya hai.,send kardiya,بھیج,no
+21,2,Maine link whatsapp per bhej dia hai,,,yes
+21,3,Mene tumhay link Whatsapp par Bhej diya hai,,,yes
+21,4,Mainy tumhy link whatsapp par bheja hai.,,,yes
+21,5,mein ne tumhain link whatsapp par bhej dia hai.,,,yes
+21,6,maine tumhey link whatsapp pr bhejdiya hai.,,,yes
+21,7,mein ne tumhe link WhatsApp par bhej diya hr,,,yes
+21,8,Mai nay tumhe link whatsapp par bhej diya hai,,,yes
+21,9,Mainy tmhy link whatsapp par bhej diya ha,,,yes
+21,10,mainay tumhain whatsapp pr link send krdi hai,send krdi,بھیج,no
+21,11,Mein ne tumhe link whatsapp par bhej diya hai,,,yes
+21,12,mein nai thumhai link whatsapp par baijh diya hai.,,,yes
+21,13,Main na tumhe link whatsapp par bhyj dia hai.,,,yes
+21,14,mainy tumy link whatsapp py bhej diya hai,,پر,no
+21,15,Mei link send krta whatsapp pr,send krta,تمہیں بھیج,no
+21,16,Mai nai Tumhe link Whatsapp par bhej diya hai,,,yes
+22,1,baarish ke baad mausum bohat pyaara hogya hai.,,,yes
+22,2,Barish k baad mausam bohat pyara hogya,,,yes
+22,3,Barish ke baad mosom bohot payara ho gaya hai,,,yes
+22,4,Barish k baad mosam bohat pyara hogaya hai.,,,yes
+22,5,baarish ke baad mausam bohat pyara ho gaya hai.,,,yes
+22,6,baarish ke baad mausam boht pyara ho gaya hai.,,,yes
+22,7,Barish ke Baad mausam bohot pyara ho gya he,,,yes
+22,8,Baarish k baad mosam bohot payara ho gaya hai,,,yes
+22,9,Barish k bd mosam boht pyara ho gya ha,,,yes
+22,10,barish kai baad mausam kitna mazay ka hogaya hai,kitna,بہت پیارا,no
+22,11,Barish ke baad musam bohut pyaara ho gaya hai,,,yes
+22,12,baarish kai baad mosam bohat piyara ho gaya hai.,,,yes
+22,13,Barish ka baad mosam bohat pyara ho gaya hai.,,,yes
+22,14,barish k bad mosam bohat pyara hogya hai,,,yes
+22,15,Mausam acha hogya barish k baad,,بہت پیارا,no
+22,16,Barish Kai Baad mausam boht pyara hogya hai,,,yes
+23,1,"paper bohat mushkil tha, mujhe kuch samajh nhi aya.",,,yes
+23,2,Paper bohat mushkil tha kuch samajh nhi aya,,,yes
+23,3,"Paper bohot mushkil tha ,mujhay Kuch samajh nahi aya",,,yes
+23,4,"Paper bohat mushkil tha, mujhy kuch samjh nahi aya.",,,yes
+23,5,"paper bohat mushkik tha, mujhe kuch samajh nahi aaya.",,,yes
+23,6,"paper boht mushkil tha, mujhe kuch samjh nahi aya.",,,yes
+23,7,"Paper bohot mushkill tha, mujhe Kuch samajh nahi aaya",,,yes
+23,8,Paper bohot mushkil tha mujhay kuch samajh nhi aya,,,yes
+23,9,"paper boht mushkil tha, mjhy kuch samjh nhe aya",,,yes
+23,10,"paper itna mushkil tha, mujhey kuch samjh nhi aya",,بہت,no
+23,11,Paper bohut mushkil tha mujhe kuch samaj nai aya,,,yes
+23,12,"paper bohat mushkil tha, mujhay kuch samajh nahi aya.",,,yes
+23,13,"Paper bohat mushkil tha, mujhe kuch samjh nahi aya.",,,yes
+23,14,paper bohat mushkil tha mujay kuch smj ni aya,,,yes
+23,15,Paper tough tha samajh nahi aayi,tough,بہت مشکل کچھ,no
+23,16,"Paper boht mushkil tha, mujhe Kuch samjh nhi aya",,,yes
+24,1,kya tum ne dupehar ka khana khaliya?,,,yes
+24,2,Kia tumne dopeher ka khaana khaa lia?,,,yes
+24,3,Kia Tum nay dopaher ka Khana khaya,,,yes
+24,4,Kia tumny dupaher ka khana kha lia hai?,,,yes
+24,5,kia tum ne dopeher ka khana kha lia hai?,,,yes
+24,6,kya tumney dopehr ka khana kha liya hai?,,,yes
+24,7,Kya aap ne dupeher ka Khana kha Liya he,,تم,no
+24,8,Kya tum nay duphr ka khana kha liya hai,,,yes
+24,9,Kya tumny dopahar ka khana kha liya ha?,,,yes
+24,10,kya tum nai dupehr ka khana kha liya hai?,,,yes
+24,11,Kya tum ne dupehar ka khana kha liya hai,,,yes
+24,12,kiya tum nai dopaiher ka khana khaya hai?,,,yes
+24,13,Kia tum na dopaher ka khana kha lia hai?,,,yes
+24,14,Kya tumny lunch krliya hai?,lunch krliya,دوپہر,no
+24,15,Tumney khana kha liya?,,دوپہر,no
+24,16,Kya Tum nai dopeher ka Khana kha liya hai?,,,yes
+25,1,sab doston ke saath trip per bohat maza aya.,,,yes
+25,2,Saare doston k saath trip per boht maza aya,saare,سب,no
+25,3,Sab dostoon ke Sath trip par bohot Maza aya,,,yes
+25,4,Sab doston k sath trip par bohat maza aya.,,,yes
+25,5,sab doston ke saath trip par bohat maza aaya.,,,yes
+25,6,sab doston ke sath trip pr boht maza aya.,,,yes
+25,7,sab doston ke Sath trip par bohot maza aaya,,,yes
+25,8,Sab doston k saath trip par bohot maza aya,,,yes
+25,9,Sab doston k sath trip par boht maza aya,,,yes
+25,10,sub friends kai sath trip pr bht maza aya,friends,,no
+25,11,Sub doston ke sath trip par bohut maza aya,,,yes
+25,12,sab doostoun kai saath trip par bohat maza aya.,,,yes
+25,13,Sab doston ka sath trip par bohat maza aya.,,,yes
+25,14,Sab friends k sath trip py bohat maza aya,friends,,no
+25,15,Sb k sth trip pr shugal lagta hai,shugal lagta,بہت مزہ,no
+25,16,Sab dosto Kai sath trip or boht Maza aya,,,yes
+26,1,gali mein itna gand hai ke chalna bhi mushkil hai.,,,yes
+26,2,Street main itna gand hai k chalna bhi mushkil,street,گلی,no
+26,3,Gali Mai itna gund hai ke chalna bhe mushkil hai,,,yes
+26,4,Gali ma itna gaand hai chalna mushkil hai.,,,yes
+26,5,gali mein itna gand hai ke chalna bhi mushkil hai.,,,yes
+26,6,gully mai itna gand hai ke chalna bhi mushkil hai.,,,yes
+26,7,Gali mein itna gand he ke chalna bhi mushkill he,,,yes
+26,8,Gali mai itna gand hai k chalna bhi mushkil hai,,,yes
+26,9,Gali main itna gand hai k chalna b mushkil ha,,,yes
+26,10,gali itni gandi hai kai chalna bhi mushkil hai,,میں,no
+26,11,Gali mein itna gand hai keh chalna bhi mushkil hai,,,yes
+26,12,gaali mein ithna ghand hai keh chalna bhi mushki hai.,,,yes
+26,13,Gali main itna gand hai kah chalna bhi mushkil hai.,,,yes
+26,14,gali me itna gand hai k walk krna mushkil,walk krna,چلنا,no
+26,15,Gali mei bht gand hai bahr na jana,bht bahr jana,اتنا چلنا مشکل,no
+26,16,Gali mak itna gnd hai Kai chlna bhi mushkil hai,,میں,no
+27,1,library saturday ke din 5 bajay band hoti hai.,saturday,ہفتے,no
+27,2,Library saturday wale din 5 baje band ho jati,saturday jati,ہفتے,no
+27,3,Library haftay Kay din 5 baje band Hoti hai,,,yes
+27,4,Library haftay k din 5 bajy band hoti hai.,,,yes
+27,5,library haftay ke din paanch bajay band hoti ahi.,,,yes
+27,6,library haftey ke din 5 bajey band hoti hai.,,,yes
+27,7,Library haftay ka din paanch bajay band hoti he,,,yes
+27,8,Library hafte k din paanch baje band hoti hai,,,yes
+27,9,Library hafty k din 5 bjy bnd hoti ha,,,yes
+27,10,library Saturday ko 5 bajay band hoti hai,saturday,ہفتے دن,no
+27,11,Library hafte ke din panch baje band hoti hai,,,yes
+27,12,library saturday ko 5 bajaye band hoti hai.,saturday,ہفتے دن,no
+27,13,Library haftay ka din 5 bajy band hoti hai.,,,yes
+27,14,Library saturday ko 5 bajay band hoti hai,saturday,ہفتے دن,no
+27,15,Library saturday ko 5 bjey band hoti hai,saturday,ہفتے دن,no
+27,16,Librarian haftai Kai din 5 bajai bn hota hai,,,yes
+28,1,bachay park mein khel kar bohat khush horhe hain.,park,باغ,no
+28,2,Bachay park main khel kr bohat khush ho rhe the,park,باغ,no
+28,3,Bachay Bagh Mai khail kar bohot Khush ho rahay hain,,,yes
+28,4,Bachay baagh ma khel kar bohat khush ho rahy hain.,,,yes
+28,5,bachay baagh mein khel kar bohat khush ho rahay hain.,,,yes
+28,6,bachey bagh mai khel ker boht khush ho rahey hain.,,,yes
+28,7,Bachay baagh mein khel kar bohot khush ho rahay hein,,,yes
+28,8,Bache baagh mai khel kar bohot khudh ho rahay hein,khudh,خوش,no
+28,9,Bachy baagh ma khel kr boht khush ho rhy hain,,,yes
+28,10,bachay park main khel kr bht khush horahay hain,park,باغ,no
+28,11,Bache baag mein khel kar bohut khush ho rahe hain,,,yes
+28,12,bachay baag mein khail kar bohat khush ho rahay hain.,,,yes
+28,13,Bachy baagh main khail kar bohat khush ho rahy hyn.,,,yes
+28,14,bachy park me khel kr bohat khush horaye hain,park,باغ,no
+28,15,Bachey park mei khel kr bht khush huey,park,باغ,no
+28,16,Bachai Bagh Mai khail kr boht Khush ho rhai hai,,,yes
+29,1,"traffic ki wajah se phir late hogaye, din kharab hogaya.",kharab,برباد,no
+29,2,Traffic ki wajah se latw hogye sara din barbaad hogya,sara,پھر,no
+29,3,"Traffic ke wajha say phir late ho Gai , din barbaad ho gaya",,,yes
+29,4,"Traffic ki waja sy phir late hogaye, din barbaad hogaya.",,,yes
+29,5,"traffic ki waja sai phir late ho gaye, din barbaad ho gaya.",,,yes
+29,6,"traffic ki wajah se phir late hogaye, din barbaad ho gaya.",,,yes
+29,7,"Traffic ki wajah se phir late ho gaye, din barbad ho gya",,,yes
+29,8,Traffic ki waja say phir late ho gaye din barbad ho gaya,,,yes
+29,9,"Traffic ki wja s phr late ho gye, din brbad ho gya",,,yes
+29,10,"traffic ki waja say phir late hogayay, poora din zaya hogaya",,برباد,no
+29,11,Traffic ki waja se phir late ho gaye din barbaad ho gaya,,,yes
+29,12,"traffic ki waja sai phir late ho gaye, din barbaad ho gaya.",,,yes
+29,13,"Traffic ki waja sa phir late ho gaye, din barbaad ho gaya.",,,yes
+29,14,Traffic ki wjah sy phir late hogaye din waste hogya,waste,برباد,no
+29,15,"Traffic ki wja se late hogaye, poora din zaya hogya",,برباد,no
+29,16,"Traffic ki waja sai phir late hogye, din barbaad hogya",,,yes
+30,1,mujhe btao ke ye raasta kahan jaata hai.,,,yes
+30,2,Mujhe batao ye raasta kidher jata,kidher,کہاں,no
+30,3,Mujhay batao ye Rasta Kahan jata hai,,,yes
+30,4,Mujhy btao k ye rasta kahan jata hai?,,,yes
+30,5,mujhe batao ke ye rasta kahan jata hai.,,,yes
+30,6,mujhe batao ke ye rasta kahan jata hai.,,,yes
+30,7,Mujhe batao ke ye Rasta Kahan jata he,,,yes
+30,8,Mujhay batao k ye rasta kaha jata hai,,,yes
+30,9,Mjhy btao k yeh rasta kahan jata ha,,,yes
+30,10,mujhey batao yai rasta kidher jata hai?,kidher,کہاں,no
+30,11,Mujhe batao keh ye raasta kahan jata hai,,,yes
+30,12,mujhay batao keh yay raasta kahan jata hai,,,yes
+30,13,Mujhe btao yah rasta kahan jata hai?,,,yes
+30,14,muje btao ye rasta kahan jata hai,,,yes
+30,15,Ye rasta kahan jata hai?,,مجھے بتاؤ,no
+30,16,Mujhe btao Kai yai Rasta kaha jata hai,,,yes
+31,1,mujhe chutti ke liye aik mail likhdo.,,,yes
+31,2,Mujhe chutti k lye ek email likh do,,,yes
+31,3,Mujhay chhuti ke liye aik email likh do,,,yes
+31,4,Mujhy chuti k liye ek email likh do.,,,yes
+31,5,mujhe chhutti ke liye aik email likh do.,,,yes
+31,6,mujhe chuti ke liye aik email likh do.,,,yes
+31,7,Mujhe chhuti ke Liye aik E-mail likhbde,,,yes
+31,8,Mujhay chuti k liyay aik email likh do,,,yes
+31,9,Mjhy chutti k lye ek email likh do,,,yes
+31,10,mujhey chutti krnai kai liyay please aik email likdho,krnai please,,no
+31,11,Mujhe chuti ke liye aik email likh do,,,yes
+31,12,mujhay chutti kai liye aik email likhdo.,,,yes
+31,13,Mujhe chutti ka liye ak email likh dou.,,,yes
+31,14,Muje chutti k liye aik email likh do,,,yes
+31,15,Mujh chutti k liey ek email likh do,,,yes
+31,16,Mujhe chuti Kai liye aik email likhdo,,,yes
+32,1,iss ka easy words mein meaning samjhado.,words,الفاظ مطلب,no
+32,2,Iska easy lafzon main matlab samjha do,,,yes
+32,3,Iss ka assan alfaaz Mai matlb samjha do,,,yes
+32,4,Iss ka asaan alfaaz ma matlab samjha do.,,,yes
+32,5,is ka aasaan alfaz mein matlab samjha do.,,,yes
+32,6,uss ka saan ilfaaz mai matlab do.,,سمجھا,no
+32,7,Is ka asaan alfaaz mein Matlab samjha do,,,yes
+32,8,Iss k asaan ilfaaz mai matlab samjha do,,,yes
+32,9,iska asaan alfaaz ma matlab smjha do,,,yes
+32,10,mujhey asaan lafzon main iska matlab samjha do,,,yes
+32,11,Is ka asaan alfaaz mein matlab samaja do,,,yes
+32,12,es ka easy words mein mathlab samjha do.,words,الفاظ,no
+32,13,Is ka asaan alfaaz ma matlab samjha dou.,,,yes
+32,14,Is ka simple words me meaning smjha do,simple words,الفاظ مطلب,no
+32,15,Mujh simple words mei bata do,simple words bata,آسان الفاظ مطلب,no
+32,16,Is ma asan alfaz Mai Matlab samjha do,,,yes
+33,1,iss paragraph ki summary batado.,summary batado,چھوٹا خلاصہ بنا,no
+33,2,Iss paragraph ki chotti si summary bana do,summary,خلاصہ,no
+33,3,Iss paragraph ka chhota sa khulasa bana do,,,yes
+33,4,Is paragraph ka chotay sa khulasa bana do.,,,yes
+33,5,is paragraph ka chhota sa khulasa bana do.,,,yes
+33,6,iss paragraph ka chora sa khulasa bana do.,chora,چھوٹا,no
+33,7,Is paragraph ka chota sa khulasa bana do,,,yes
+33,8,Iss paragraph ka chota sa khulasa bana do,,,yes
+33,9,Is paragraph ka chota sa khulasa bna do,,,yes
+33,10,is paragraph ko summarise krdo,summarise krdo,چھوٹا خلاصہ بنا,no
+33,11,Is paragraph ka chota sa kulasa bana do,,,yes
+33,12,es paragraph ki chota si summary bana do.,summary,خلاصہ,no
+33,13,Is paragraph ka chota sa khulasa bana dou.,,,yes
+33,14,Is paragraph ki choti c summary bana do,summary,خلاصہ,no
+33,15,Eski choti si aummary bana do,eski aummary,پیراگراف خلاصہ,no
+33,16,Is paragraph ka chota sa khulasa bna do,,,yes
+34,1,mujhe kal subha 7 bajay remind kara dena.,remind kara,دلا,no
+34,2,Mujhe kal subha 7 baje yaad krwa dena,krwa,دلا,no
+34,3,Mujhay subha saat baje yaad dila dena,,کل,no
+34,4,Mujhy kal subha 7 bajy yaad dila dena.,,,yes
+34,5,mujhe kal subha saat bajay yaad dila dena.,,,yes
+34,6,mujhe kal subha saat bajey yaad dila dena.,,,yes
+34,7,mujhe Kal subah Saath bajay yaad dila dena,,,yes
+34,8,Mujhay kal subha saat baje yaad dila dena,,,yes
+34,9,Mujhy kal sbh 7 bjy yaad dila dena,,,yes
+34,10,mujhey kul subha 7 bajay reminder day daina,reminder,دلا,no
+34,11,Mujhe kal subah 7 baje yaad se utha dena,,دلا,no
+34,12,mujhay kal subha 7 bajaye yaad dila daina,,,yes
+34,13,Mujhe kal subha 7 bajy yaad dila deena.,,,yes
+34,14,Muje kal subah 7 bajay yad dila dena,,,yes
+34,15,Mujh kal subah 7 bajey remind krwa dena,remind krwa,دلا,no
+34,16,Mujhe Kal subha saat bajai yaad dila dena,,,yes
+35,1,"ye code kyun nhi chal raha, sahi kardo.",,ٹھیک,no
+35,2,Ye code kiun nhi chal rha theek krdo,,,yes
+35,3,"Ye code nahi chal Raha , theek kar do",,کیوں,no
+35,4,"Ye code kyu nahi chal raha, theek kar do.",,,yes
+35,5,"ye code kiun nahi chal rha, theek kar do.",,,yes
+35,6,"ye code kyun nahi chal rha, theek ker do.",,,yes
+35,7,"ye code kyun nahi chal rha, theek kar do",,,yes
+35,8,"Ye code kyu nhi chal raha , theek kar do",,,yes
+35,9,"Yeh code kyu nhe chal rha, thk krdo",,,yes
+35,10,"yai code kyun nhi chal raha, mujhey theek kr do",mujhey,,no
+35,11,Ye code kyun nai chal raha? theek ker do,,,yes
+35,12,"yay kuin nahi chal raha, theek kardo.",,,yes
+35,13,"Yah code kiu nahe cahl raha, theek kar dou.",cahl,چل,no
+35,14,Ye code kyun nai chalra theek krdo,,,yes
+35,15,Ye code kyn nahi chal raha,,ٹھیک کر,no
+35,16,"Yai code kyu nhi chal rha, theek kr do.",,,yes
+36,1,raat ke khanay ke liye koi acha idea do.,,آسان ترکیب بتاؤ,no
+36,2,Raat k khaane k lye koi asaan recipe batao,recipe,ترکیب,no
+36,3,Raat ke khane Kay Liye koi assan tarqeeb batao,,,yes
+36,4,Raat k khanay k liye koi asaan tarqeeb batao..,,,yes
+36,5,raat ke khanay ke liye kui aasaan tarkeeb batao.,,,yes
+36,6,raat ke khaney ke liye koi asaan tarqeeb batao.,,,yes
+36,7,Raat ke khanay ke Liye koi asaan tarqeen batao,,,yes
+36,8,Raat k khaane k liyay koi asaan tarqeeb batao,,,yes
+36,9,Raat k khany k lye koi asan tarqeeb btao,,,yes
+36,10,raat kai khanay kai liyay koi asaan option batao,option,ترکیب,no
+36,11,Raat ke khane ke liye koyi asaam terkeeb batao,asaam,آسان,no
+36,12,raat kai khanay kai liye koi asaan thareeka batao.,,,yes
+36,13,Raat ka khany ka liye koi asaan tarkeeb btao.,,,yes
+36,14,Raat k dinner k liye koi simple recipe bta do,dinner simple recipe,آسان ترکیب,no
+36,15,Raat k khaney k liey koi asan recipe batao,recipe,ترکیب,no
+36,16,Raat Kai khanai Kai liye asan tarkeeb btao,,,yes

@@ -59,5 +59,7 @@ RUSAD is downloaded when the code runs and is not stored in this repository. One
 - The sample is small, so the intervals are wide. Where two intervals overlap, the two models are not distinguishable on this data.
 - RUSAD has only positive and negative labels, so the E3 classifier cannot answer "neutral". Flip rate uses all sentences; accuracy uses only the positive and negative ones.
 - E1 compares two spellings of "the same word" only when two writers typed the same number of words for a sentence, matching words by position.
+- Writers were asked to keep the words of each sentence but were allowed to mix in English, so some differences come from word choice as well as spelling. `data/wording.csv` marks those answers, and the main numbers are reported with and without them.
+- The form's own instructions contained a few Roman Urdu words, including "nahi", which some writers may have copied.
 - The E4 normaliser is a short list of sound rules written from general knowledge of Roman Urdu typing, not tuned on these sentences. It is a simple baseline next to methods such as the phonetic clustering of [Khan et al. (2020)](https://arxiv.org/abs/2004.00088), and it merges some words wrongly.
 - Spelling variation in Roman Urdu is an established research topic. This is a small measurement on school-collected data.

@@ -123,6 +123,18 @@ def render(tables: Path, figures: str = "results/figures") -> str:
     out += [f"The classifier is logistic regression on frozen embeddings, fitted on {raw_holdout['n_train'].iloc[0]} "
             f"RUSAD reviews. Accuracy on {raw_holdout['n_test'].iloc[0]} held-out RUSAD reviews: {held}.", ""]
 
+    if info["answers_with_changed_words"] != "not checked":
+        out += ["### Did people change words, or only spelling?", "",
+                f"Writers could mix in English, so some changed a word and not only its spelling. "
+                f"{info['answers_with_changed_words']} of {info['answers']} answers were marked this way. "
+                "The table repeats the main numbers without them.", ""]
+        rows = []
+        for metric in ("similarity_gap", "retrieval_roman_to_en", "flip_rate"):
+            for condition, label in (("raw", "all answers"), ("same_words", "same words only")):
+                rows.append([f"{METRIC_NAMES[metric]}, {label}"]
+                            + [_cell(_get(summary, m, metric, condition), metric) for m in models])
+        out += [_table(["", *models], rows), ""]
+
     if len(models) > 1:
         out += ["### Are the models distinguishable?", "",
                 "Each row is model A minus model B on the same resampled sentences. "

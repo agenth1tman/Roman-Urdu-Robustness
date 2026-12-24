@@ -1,0 +1,649 @@
+sentence_id,script,writer_id,text,label
+1,en,0,"Today's match was amazing, our team won.",positive
+1,roman,1,"aaj ka match bohat zabardast tha, humari team jeet gayi.",positive
+1,roman,2,Aaj ka match bohat acha tha humari team jeet gyi,positive
+1,roman,3,AJ ka match bohot zabardast thaa hamari teem Jeet gai,positive
+1,roman,4,Aj ka match bohat zabardast tha. Humari team jeet hai.,positive
+1,roman,5,"aaj ka match bohat zabardast tha, hamari team jeet gayi.",positive
+1,roman,6,"aj ka math boht zabardast tha, humari team jeet gayi.",positive
+1,roman,7,"Aaj ka match bohot zabardastbtha, humari team Jeet gayi",positive
+1,roman,8,"Aaj ka match bohot zabardast tha , hamari team jeet gai",positive
+1,roman,9,"Aj ka match boht zabardast tha, hamari team jeet gayi.",positive
+1,roman,10,"Aaj ka match was amazing, humari team jeet gayi.",positive
+1,roman,11,"Aj ka match bohut zaberdast tha, humari team jeet gayi",positive
+1,roman,12,"Aj ka match bohat zabardast tha, humari team jheet gai.",positive
+1,roman,13,"Aj kal ka match bohat zabardast tha, humari team jeet gai.",positive
+1,roman,14,Aj ka match bohat zabrdast tha hamari team jeet gai,positive
+1,roman,15,Aaj ka match acha tha ham jeet gaye,positive
+1,roman,16,"Aj ka march boht zabardasti tha, hmari team Jeet gyi.",positive
+1,ur,0,آج کا میچ بہت زبردست تھا، ہماری ٹیم جیت گئی۔,positive
+2,en,0,I could not sleep all night and my head hurts.,negative
+2,roman,1,mujhe raat bhar neend nhi ayi aur sar mein dard raha.,negative
+2,roman,2,mujhe sari raat neend nhi ayi aur ab sar dard kr rha,negative
+2,roman,3,Mujhay Raat bhar neend nahi ati or sar Mai Dard hai,negative
+2,roman,4,Mujhy raat bhar nend nahi ai or sar ma dard hai.,negative
+2,roman,5,mujhe raat bhar neend nahi ayi aur sar mein dard hai.,negative
+2,roman,6,mujhe raat bhar neend nahi ayi aur sar mai dard hai.,negative
+2,roman,7,Mujhe raat bhar neend nahi Aayi aur sar mein dard he,negative
+2,roman,8,Mujhay raat bhar neend nhi aye aur sarr mai dard hai.,negative
+2,roman,9,Mujhy raat bhar nend nhe aayi aur sar main dard hai,negative
+2,roman,10,Mujhey poori raat neend nhi ayi isi liyay sar main bht dard horahi hai,negative
+2,roman,11,Mujhe raat baar neend nai aayi aur sar mein dard tha,negative
+2,roman,12,Mujhay raat bhar neend nahi ai aur sar mein dard hai.,negative
+2,roman,13,Mujhe raat bhar neend nahi ai aur sir ma dard hay.,negative
+2,roman,14,Muje raat bhar neend ni ayi or sir me dard hai,negative
+2,roman,15,"Mujh raat neend nahi aayi, ser dard ki waja se",negative
+2,roman,16,Mujhe raat Bhar neend ni ayi aur sar Mai Dard hai,negative
+2,ur,0,مجھے رات بھر نیند نہیں آئی اور سر میں درد ہے۔,negative
+3,en,0,What time will tomorrow's class start?,neutral
+3,roman,1,kal ki class kitnay bajay shuru hogi?,neutral
+3,roman,2,kal class kitne baje hai?,neutral
+3,roman,3,Kal ke class Kitne baje Shuru ho ge,neutral
+3,roman,4,Kal ki class kitny bajy shuru hogi?,neutral
+3,roman,5,kal ki class kitnay bajay shuru ho gi?,neutral
+3,roman,6,kal ki class kitney baje shuru hogi?,neutral
+3,roman,7,Kal ki class kitne bajay shuru hogi?,neutral
+3,roman,8,Kal ki class kitnay baje shuru hoye gi,neutral
+3,roman,9,Kal ki class kitny bjy shuru ho g?,neutral
+3,roman,10,kul ki class kis time shuru hogi?,neutral
+3,roman,11,Kal ki class kitne baje shuru ho gi,neutral
+3,roman,12,kal ki class kithnay bajay shuru ho gi.,neutral
+3,roman,13,Kal ki class kitnay bahy shuru hogi?,neutral
+3,roman,14,Kal ki class kitny bajy shuru hogi,neutral
+3,roman,15,Kal class kitney bajey hai?,neutral
+3,roman,16,Kal ki class kitnai bajai shuru hogi?,neutral
+3,ur,0,کل کی کلاس کتنے بجے شروع ہو گی؟,neutral
+4,en,0,My mother's cooking is always very good.,positive
+4,roman,1,ammi ke haath ka khana humesha bohat acha hota hai.,positive
+4,roman,2,mama k haath ka khaana hamesha bara acha hota,positive
+4,roman,3,Ami ke hath ka Khana hamaisha bohot acha hota hai,positive
+4,roman,4,Ami k hath ka khana hmesha bohat acha hota hai.,positive
+4,roman,5,ammi ke haath ka khana hamesha bohat acha hota hai.,positive
+4,roman,6,ami ke hath ka khana humesha boht acha hota hai.,positive
+4,roman,7,Ammi ke haath ka Khana hamesha acha hota he,positive
+4,roman,8,Ammi k haath ka khana hamesha bohot acha acha hota hai,positive
+4,roman,9,Ammi k hath ka khana hamesha boht acha hota hai,positive
+4,roman,10,I love mama kai hath ka khana,positive
+4,roman,11,Ammi ke hath ka khana himesha bohut acha hota hai,positive
+4,roman,12,Ammi kai haath ka khana humaisha bohat acha hota hai.,positive
+4,roman,13,Ammi ka hath ka khana humesha bohat acha hota hy.,positive
+4,roman,14,Ami k hath ka khana hamesha bohat acha hota hai,positive
+4,roman,15,Mama ke hath ka khana bht ala hota hai,positive
+4,roman,16,Ammi Kai hath ka Khana hamesha boht acha hota hai,positive
+4,ur,0,امی کے ہاتھ کا کھانا ہمیشہ بہت اچھا ہوتا ہے۔,positive
+5,en,0,"My phone has broken again, I am very angry.",negative
+5,roman,1,"mera phone phir kharab hogaya hai, bohat ghussa araha hai.",negative
+5,roman,2,mera phone phir khrab hogya bara gussa aa rha,negative
+5,roman,3,"Mera phone phir kharab ho gaya hai , bohot gussa araha hai",negative
+5,roman,4,Mera phone phir kharab hogaya hai. Bohat gusa aa raha hai.,negative
+5,roman,5,"mera phone phir kharab ho gaya hai, bohat ghusa aa raha hai.",negative
+5,roman,6,"mera phone phir kharab ho gaya hai, bohat ghusa arha hai.",negative
+5,roman,7,"Mera phone phir kharab ho gya he, bohot ghussa aa rha he",negative
+5,roman,8,"Mera phone phir kharab ho gaya hai , bohot ghussa araha hai",negative
+5,roman,9,"Mera phone phr khrab ho gya hai, bkht ghussa aa rha ha",negative
+5,roman,10,"mujhey bht gussa araha hai, mera phone phirsay khraab hogaya hai",negative
+5,roman,11,"Mera phone phir kharab ho gaya hai, bohut gussa araha hai",negative
+5,roman,12,"meira phone phir kharab ho gaya, bohat ghusa araha hai.",negative
+5,roman,13,"Mera phone phir kharab ho gaya hy, bohat gussa a raha hy.",negative
+5,roman,14,mera phone phir khrab hogya hai bohat gussa ara hai,negative
+5,roman,15,Mera phone phir kharab hogya bht gussa arha,negative
+5,roman,16,"Mera phone phir khrab hogya hai, boht gussa arha hai",negative
+5,ur,0,میرا فون پھر خراب ہو گیا ہے، بہت غصہ آ رہا ہے۔,negative
+6,en,0,He went to the market with his brother yesterday.,neutral
+6,roman,1,woh kal apne bhai ke saath bazaar gaya tha.,neutral
+6,roman,2,wo kal apne bhai k saath market gyi thi,neutral
+6,roman,3,Wo Kal apne bhai ke Sath Bazar gaya tha,neutral
+6,roman,4,Wo kal apny bhai k sath bazaar gya tha.,neutral
+6,roman,5,woh kal apnay bhai ke saath bazaar gaya tha.,neutral
+6,roman,6,woh kal apney bhai ke sath bazar gaya tha.,neutral
+6,roman,7,Wo Kal Apne Bhai ke Sath bazaar gya tha,neutral
+6,roman,8,Wo kal apnay bhai k saath bahar gaya tha,neutral
+6,roman,9,Wo kal apny bhai k sth bazar gya tha.,neutral
+6,roman,10,wo kul apnai bhai kai sath market gaya tha,neutral
+6,roman,11,Wo kal apne bhai ke sath bazaar gaya tha,neutral
+6,roman,12,wo kal apni bhai kai saath bazaar gaya tha.,neutral
+6,roman,13,Woh kal apny bhai ka sath bazar gaya tha.,neutral
+6,roman,14,wo kal apny bhai k sath bazar gya tha,neutral
+6,roman,15,Wo kal apney bhai k sth bazar gya,neutral
+6,roman,16,Wo Kal apnai Bhai Kai sath Bazar gya tha.,neutral
+6,ur,0,وہ کل اپنے بھائی کے ساتھ بازار گیا تھا۔,neutral
+7,en,0,"My result was very good, everyone at home is happy.",positive
+7,roman,1,"mera result bohat acha aya hai, sab ghar walay khush hain.",positive
+7,roman,2,Mera result boht acha aya poori family khush hai,positive
+7,roman,3,"Mera result bohot acha Aya hai , sab Ghar wale Khush hain",positive
+7,roman,4,Mera result bohat acha aya hai. Sab ghar waly bohat khush hain.,positive
+7,roman,5,"mera result bohat acha aaya hai, sab ghar walay khush hain.",positive
+7,roman,6,"mera result boht acha aya hai, sab gharwalay khush hain",positive
+7,roman,7,"Mera result bohot acha he, sab Ghar walaay khush hein",positive
+7,roman,8,"Mera result bohot acha aya hai , sab ghar walay khush hein",positive
+7,roman,9,"Mera result boht acha aya ha, sb ghr waly boht khush hain.",positive
+7,roman,10,mera result bht acha aya hai and meray ghar wali bhi bht khush hain,positive
+7,roman,11,"Mera result bohut acha aya hai, sub ghar wale khush hain",positive
+7,roman,12,"meira result bohat acha aya hai, sab ghar walay khush hain.",positive
+7,roman,13,"Mera result bohat acha aya hy, sab ghar waly khush hyn.",positive
+7,roman,14,mera result bohat acha aya hai sab ghar walay khush hain,positive
+7,roman,15,Mera result acha aya sab khush hain,positive
+7,roman,16,"Mera rizlt boht acha aya, sab Ghar walai Khush hai.",positive
+7,ur,0,میرا رزلٹ بہت اچھا آیا ہے، سب گھر والے خوش ہیں۔,positive
+8,en,0,"Why did he lie to me, it really hurt.",negative
+8,roman,1,"uss ne mujh se jhoot kyun bola, bohat dukh hua.",negative
+8,roman,2,Uss ne mujhse jhoot kiun bola bohat afsos hua,negative
+8,roman,3,"Issne mujh say jhoot kiun bola ,bohot dukh hua",negative
+8,roman,4,"Usny mujhsy jhoot kyu bola, bohat dukh howa.",negative
+8,roman,5,"us ne mujh sai jhoot kiun bola, bohat dukh hua.",negative
+8,roman,6,"uss ne mujhse jhoot kyun bola, boht dukh hua.",negative
+8,roman,7,"Is ne mujhbse jhoot kyu bola, bohot dukh hua",negative
+8,roman,8,"Iss nay mujh say jhoot kyu bola , bohot dukh how",negative
+8,roman,9,"Usny mujhsy jhoot kyu bola, boht dukh huwa",negative
+8,roman,10,"Is nai mujh say jhoot kyun bola hai, mujhey bht dukh hoa",negative
+8,roman,11,"Us ne mere se jhoot kyun bola, bohut dukh hua",negative
+8,roman,12,"es nai mujh sai jhoot kuin bola, bohat dukh huwa.",negative
+8,roman,13,"Is nay mujh sa jhoot kiu bola, bohat dukh hoa.",negative
+8,roman,14,Us ny mujhse jhoot kyu bola bohat dukh hua,negative
+8,roman,15,Usney mujh se jhoot bola bht dukh hua,negative
+8,roman,16,"Is nai mujhe sai jhoot bola, boht dukh hua",negative
+8,ur,0,اس نے مجھ سے جھوٹ کیوں بولا، بہت دکھ ہوا۔,negative
+9,en,0,The teacher said the assignment has to be submitted by Monday.,neutral
+9,roman,1,teacher ne kaha hai ke assignment monday tak submit karwani hai.,neutral
+9,roman,2,Teacher ne bola k assignment friday tak submit krani,neutral
+9,roman,3,Teacher ne kaha hai ke assignment peer tak jama'a karwani hai,neutral
+9,roman,4,Teacher ny kaha hai k assignment monday tak jama karwani hai.,neutral
+9,roman,5,teacher ne kaha ke assignment peer tak jama karwani hai.,neutral
+9,roman,6,teacher ne kaha hai ke assignment monday tak jama kerwani hai,neutral
+9,roman,7,Teacher ne kaha ke assignment paper tak jama karwani he,neutral
+9,roman,8,Teacher nay kaha hai k assignment peer tk jama karwani hai,neutral
+9,roman,9,Teacher ny kaha assignment peer tk jama krwani han,neutral
+9,roman,10,teacher nai kaha hai kai kaam monday tuk submit krwana hai,neutral
+9,roman,11,Teacher ne kaha hai keh assignment peer tak jama kerwani hai,neutral
+9,roman,12,teacher nai kaha hai keh assignment monday tak jama karwani hai.,neutral
+9,roman,13,Teacher nay kaha hay kah assignment monday tak jama karwani hy.,neutral
+9,roman,14,teacher ny kaha hai k assignment monday tk submit krwani hai,neutral
+9,roman,15,Teacher ne kaha hai k assigment monday tak submit krwani hai,neutral
+9,roman,16,Teacher nai kaha hai Kai assignment pair tk Jamma krwani hai,neutral
+9,ur,0,ٹیچر نے کہا ہے کہ اسائنمنٹ پیر تک جمع کروانی ہے۔,neutral
+10,en,0,"Life is very beautiful, we should just stay happy.",positive
+10,roman,1,"zindagi bohat khoobsurat hai, bas khush rehna chahiye.",positive
+10,roman,2,Zindagi bohat khoobsurat hai bus khush rehna chahiye,positive
+10,roman,3,"Zindagi bohot khubsurat hai,bas Khush rehna chhaye",positive
+10,roman,4,"Zindagi bohat khoobsurat hai, bs khush rehna chahiye..",positive
+10,roman,5,"zindagi bohat khubsurat hai, bas khush rehna chahiye.",positive
+10,roman,6,"zindagi boht khoobsurat hai, bas khush rehna chaiye.",positive
+10,roman,7,"Zindagi bohot khoobsoorat he, bas khushhl rehna chaiye",positive
+10,roman,8,"Zindagi bohot khubsoorat hai , bas khush rehna chahiyay hai",positive
+10,roman,9,"Zindgai boht khoobsurat hai, bs khush rehna chaiye",positive
+10,roman,10,"Zindagi itni khubsurat hai, bus insaan ko khush rehna chahiyay",positive
+10,roman,11,"Zindagi bohut khoobsorat hai, bus khush rehna chahiye",positive
+10,roman,12,"zindagi bohat khoobsurat hai, bas khush rehna chahiyaye.",positive
+10,roman,13,"Zindagi bohat khubsurat hay, bas khush rehna chahiye.",positive
+10,roman,14,zindagi bohat khubsurat hai bas khush rehna chaiye,positive
+10,roman,15,Zindagi achi hai bs khush rehna chahiey,positive
+10,roman,16,"Zindagi boht khoobsoorar hai, Khush rehna chahiye",positive
+10,ur,0,زندگی بہت خوبصورت ہے، بس خوش رہنا چاہیے۔,positive
+11,en,0,The internet is so slow that nothing is working.,negative
+11,roman,1,internet itna slow hai ke kuch bhi nhi chal raha.,negative
+11,roman,2,Internet itna slow hai kuch bhi nhi chal rha,negative
+11,roman,3,Internet itna slow hai ke Kuch bhe nahi chal raha,negative
+11,roman,4,Internet itna slow hai k kuch bhi nahi chal raha.,negative
+11,roman,5,internet itna slow hai ke kuch bhi nahi chal raha,negative
+11,roman,6,internet itna slow hai ke kuch bhi nahi chal rha.,negative
+11,roman,7,Internet itna slow he ke Kuch bhi nahi chal rha,negative
+11,roman,8,Internet itna slow hai k kuch bhi nhi chal raha,negative
+11,roman,9,Internet itna slow ha k kuch b nhe chal raha.,negative
+11,roman,10,aik to yai internet itna slow hai kai kuch bhi nhi chal raha ajeeb,negative
+11,roman,11,Internet itna slow hai ke kuch bhi nai chal raha,negative
+11,roman,12,internet ithna slow hai keh kuch bhi nahi chal raha.,negative
+11,roman,13,Internet itna slow hy kah kuch bhi nahi chal raha.,negative
+11,roman,14,Internet itna slow hai k kuch b nai chalra,negative
+11,roman,15,Net bht slow hai kch nahi chal raha,negative
+11,roman,16,Internet itna slow hai Kai Kuch bhi nhi chal rha,negative
+11,ur,0,انٹرنیٹ اتنا سلو ہے کہ کچھ بھی نہیں چل رہا۔,negative
+12,en,0,Who put this book on the table?,neutral
+12,roman,1,ye kitaab table per kis ne rakhi hai?,neutral
+12,roman,2,Ye book table per kisne rakhi?,neutral
+12,roman,3,Ye kitab mez par kis ne rakhi hai,neutral
+12,roman,4,Ye kitab table par kisny rakhi hai?,neutral
+12,roman,5,ye kitaab maiz par kis ne rakhi hai?,neutral
+12,roman,6,ye kitaab table pr kis ne rakhi hai?,neutral
+12,roman,7,Ye kitaab maiz par kis ne rakhi he,neutral
+12,roman,8,Ye kitaab maiz par kis nay rakhi hai,neutral
+12,roman,9,Yeh kitaab maiz par kisny rakhi ha?,neutral
+12,roman,10,yai book kis nai table pr rakhi hai?,neutral
+12,roman,11,Ye kitaab mez pe kis ne rakhi hai,neutral
+12,roman,12,yay book table par kis nai rakhi hai.,neutral
+12,roman,13,Yeh book table par kis nay rakhi?,neutral
+12,roman,14,ye book table py kisny rakhi hai,neutral
+12,roman,15,Ye book table pr kisney rakhi hai,neutral
+12,roman,16,Yai kitab maiz phir kis nai rakhi hai?,neutral
+12,ur,0,یہ کتاب میز پر کس نے رکھی ہے؟,neutral
+13,en,0,"I liked this film a lot, the story was wonderful.",positive
+13,roman,1,"ye film mujhe bohat pasand ayi, story kamaal ki thi.",positive
+13,roman,2,Ye film mujhe bohat pasand ayi story kamal thi,positive
+13,roman,3,"Ye film mujhay bohot Pasand ai , Kahani Kamal ke thee",positive
+13,roman,4,"Ye film mujhy bohat pasand ai, kahani kamal thi.",positive
+13,roman,5,"ye film mujhe bohat pasand aayi, kahani kamaal ki thi.",positive
+13,roman,6,"ye film mujhe boht pasand ayi, ye kahani kamal ki thi.",positive
+13,roman,7,"Ye Kalam mujhe bohot Pasand ayi, Kahani Kamal ki thi",positive
+13,roman,8,"Ye film mujhay bohot pasand aye , kahani kamal ki thi",positive
+13,roman,9,"Yeh film mujhy boht pasnd aayi, kahani kamal ki th.",positive
+13,roman,10,"Mujhey yai movie bht achi lagi, is ki story itnay mazay ki thi",positive
+13,roman,11,"Ye film mujje bohut pasand aayi, kahani kamaal ki thi",positive
+13,roman,12,"yay film mujhay bohat passand ai, kahani kamaal ki thi.",positive
+13,roman,13,"Ya movie mujhe bohat pasand ai, story kamal thi.",positive
+13,roman,14,ye movie muje psnd ayi story fit thi,positive
+13,roman,15,Ye film mujh achi lagi story achi thi,positive
+13,roman,16,"Yai film mujhe Pasand ayi, Kahani Kamal ki thi",positive
+13,ur,0,یہ فلم مجھے بہت پسند آئی، کہانی کمال کی تھی۔,positive
+14,en,0,Everything has become very expensive these days.,negative
+14,roman,1,aaj kal har cheez bohat mehngi hogayi hai.,negative
+14,roman,2,Aaj kal har cheez bohat mehangi hogyi,negative
+14,roman,3,AJ kal har cheez bohot mehengi ho Gai hai,negative
+14,roman,4,Ajkal har chez bohat mehngi hogai hai.,negative
+14,roman,5,aaj kal har cheez bohat mehengi ho gayi hai.,negative
+14,roman,6,aj kal hr cheez boht mehngi hogayi hai.,negative
+14,roman,7,Aaj kal har cheez bohot mehengi ho gayi he,negative
+14,roman,8,Aaj kal har cheez bohot mehngi ho gai hai,negative
+14,roman,9,Ajkl hr chez boht mehngi ho gyi ha,negative
+14,roman,10,aj kul har cheez hi bht mehngi hogayi hai,negative
+14,roman,11,Aj kal har cheez bohut mehangi ho gayi hai,negative
+14,roman,12,aj kal har cheez bohat mehngi ho gai hai.,negative
+14,roman,13,Aj kal har cheez bohat mehangi ho gai hai.,negative
+14,roman,14,ajkal har cheez bohat expensive hogai hai,negative
+14,roman,15,Aaj kal he ceez ee mehngi hai,negative
+14,roman,16,Aj Kal har cheez mehngi hogai hai,negative
+14,ur,0,آج کل ہر چیز بہت مہنگی ہو گئی ہے۔,negative
+15,en,0,The bus stop is about ten minutes away from here.,neutral
+15,roman,1,bus stop yahan se taqreeban 10 minute duur hai.,neutral
+15,roman,2,Bus stop yahaan se takreeban 10 minute door hai,neutral
+15,roman,3,Bus stop yaha se taqreban das minute door hai,neutral
+15,roman,4,Bus stop yahan sy taqreeban 10 minutes dur hai.,neutral
+15,roman,5,bas stop yahan sai taqreeban das mint door hai.,neutral
+15,roman,6,bas stop yahan se taqreban 10 minute dur hai.,neutral
+15,roman,7,Bus stop yahan se taqreeban 10 min door he,neutral
+15,roman,8,Bus stop yaha say taqreeban das minute dur hai,neutral
+15,roman,9,Bus stop yahan se taqreeban das mint door hai.,neutral
+15,roman,10,bus stop yahan say ig 10 minute door hai,neutral
+15,roman,11,Bus stop yahan se takriban dus mint dur hai,neutral
+15,roman,12,bus stop yahan sai almost 10 mint door hai.,neutral
+15,roman,13,Bus stop yahan sa takreeban das min door hai.,neutral
+15,roman,14,bus stop yahan sy almost 10 minutes dur hai,neutral
+15,roman,15,Bus stop yahan se 10 mint door hai,neutral
+15,roman,16,Bus stop yaha sai tabreeban 10 mint door hai,neutral
+15,ur,0,بس سٹاپ یہاں سے تقریباً دس منٹ دور ہے۔,neutral
+16,en,0,"You helped me a lot, thank you from the heart.",positive
+16,roman,1,"tum ne meri bohat madad ki, dil se shukriya",positive
+16,roman,2,Tum ne meri bohat help ki genuinely thankyou,positive
+16,roman,3,"Tum nay bohot madad ke , Dil say shukriya",positive
+16,roman,4,"Tum ny meri bohat madad ki, dil sy shukariya.",positive
+16,roman,5,"tum ne meri bohat madad ki, dil sai shukriya.",positive
+16,roman,6,"tumney meri boht madad ki, dil se shukriya.",positive
+16,roman,7,"Tum ne Meri bohot madad ki, Dil se shukriya",positive
+16,roman,8,"Tumne meri bohot madad ki , dil say shukriya",positive
+16,roman,9,"Tmny meri boht madad ki, dil sy shukriya",positive
+16,roman,10,"Tum nai meri itni help ki hai, dil say shukriya",positive
+16,roman,11,Tum ne meri bohut madad ki dil se shukriya,positive
+16,roman,12,"tum nai meiri bohat help ki, dil sai shukariya",positive
+16,roman,13,"Tum na meri bohat madad ki, dil sa shukriya.",positive
+16,roman,14,Tm ny meri bohat help ki dil sy thanks,positive
+16,roman,15,"Tumney meri madad ki, thanks",positive
+16,roman,16,"Tum nai Meri madad ki, Dil sai shukriya",positive
+16,ur,0,تم نے میری بہت مدد کی، دل سے شکریہ۔,positive
+17,en,0,The driver was very rude and also charged too much.,negative
+17,roman,1,driver ne bohat badtameezi ki aur paisay bhi zyada liye.,negative
+17,roman,2,Driver ne bohat badtameezi ki aur paise bhi zyada liye,negative
+17,roman,3,Director nay bohot battamezi kr or paise bhe zada liye,negative
+17,roman,4,Driver ny bohat bdtameezi ki or paisy bhi zada liye.,negative
+17,roman,5,driver ne bohat badtameezi ki aur paise bhi zyada liye.,negative
+17,roman,6,driver ne boht badtameezi ki aur paisey bhi zyada liye.,negative
+17,roman,7,driver ne bohot badtameezi ki aur pese bhi zyada liye,negative
+17,roman,8,Driver nay bohot badtameezi ki aur paisay bhi zyada liyay,negative
+17,roman,9,Driver ny boht badtmizi ki or paisy bhi zyada liye,negative
+17,roman,10,driver nai itni badtameezi bhi ki or paisay bhi zyada lai liyay,negative
+17,roman,11,Driver ne bohut badtameezi ki aur paise bhi zyada liye,negative
+17,roman,12,driver nai bohat batameezi ki aur paisay bhi ziyada liay.,negative
+17,roman,13,Driver nay bohat badtamezi ki aur pasy bhi zyada liye.,negative
+17,roman,14,driver ny bohaat badtameezi ki or paisy b zyada liye,negative
+17,roman,15,Driver bdtmeez tha r paisey bhi ziyada liey,negative
+17,roman,16,Driver hai boht badtameezi ki aur pasai bhi zyada liye.,negative
+17,ur,0,ڈرائیور نے بہت بدتمیزی کی اور پیسے بھی زیادہ لیے۔,negative
+18,en,0,Grandmother's house is right near our house.,neutral
+18,roman,1,nani ka ghar humaray ghar ke paas hi hai.,neutral
+18,roman,2,Nano ka ghar humare ghar k paas hi hai,neutral
+18,roman,3,Nani ka Ghar hamare Ghar ke pass he hai,neutral
+18,roman,4,Nani ka ghar humary ghar k paas hai.,neutral
+18,roman,5,nani ka ghar hamaray ghar ke paas hi hai.,neutral
+18,roman,6,nani ka ghar humarey ghar se pass hi hai.,neutral
+18,roman,7,Naayi ka Ghar humaaray Ghar ke paas hi he,neutral
+18,roman,8,Nani ka ghar hamre ghar k pas hi hai,neutral
+18,roman,9,Nani ka ghar hamary ghr k pas he ha,neutral
+18,roman,10,nano ka ghar humaray ghar kai kareeb hi hai,neutral
+18,roman,11,Nani ka ghar humare ghat ke pass hi hai,neutral
+18,roman,12,nano ka ghar humaray ghar kai paas hi hai.,neutral
+18,roman,13,Nani ka ghar humary ghar ka pas hi hay.,neutral
+18,roman,14,nani ka ghar hamary ghar k pas hai,neutral
+18,roman,15,Nani ka ghar hamarey paas ee hai,neutral
+18,roman,16,Nani ka Ghar hmarai Ghar Kai paas hi hai,neutral
+18,ur,0,نانی کا گھر ہمارے گھر کے پاس ہی ہے۔,neutral
+19,en,0,"The new cafe is very good, its coffee is excellent.",positive
+19,roman,1,"naya cafe bohat acha hai, wahan ki coffee insane hai.",positive
+19,roman,2,Naya cafe bohat acha hai udher ki coffee bhi kamal hai,positive
+19,roman,3,Naya cafe bohot acha hai wahan ke coffee lajawab hai,positive
+19,roman,4,"Naya cafe bohat acha hai, wahan ki coffee kamal hai.",positive
+19,roman,5,"naya cafe bohat acha hai, wahan ki coffee lajawab hai.",positive
+19,roman,6,"naya cafe boht acha hai, wahan ki kaafi lajawab hai.",positive
+19,roman,7,"Naya cafe bohot acha he, wahan ki coffee lajawab he",positive
+19,roman,8,"Naya cafe bohot acha hai , waha ki coffee laajawab hai",positive
+19,roman,9,"Naya cafe boht acha ha, wahan ki coffee lajawab hai",positive
+19,roman,10,"naya cafe itna acha hai, unki coffee is so yum",positive
+19,roman,11,Naya cafe bohut acha hai wahan ki coffee lajawab hai,positive
+19,roman,12,naya kai bohat acha hai aur wahan ki coffe bohat lajawab hai.,positive
+19,roman,13,"New cafe bohat acha hai, wahan coffee la jawab hai.",positive
+19,roman,14,new cafe bohat acha hai wahan ki cofee fit hai,positive
+19,roman,15,New cafe acha hai coffee bhi achi hai,positive
+19,roman,16,"Naya cafe boht acha hai, waha ki coffee lajawab hai.",positive
+19,ur,0,نیا کیفے بہت اچھا ہے، وہاں کی کافی لاجواب ہے۔,positive
+20,en,0,"He never comes on time, I do not like it at all.",negative
+20,roman,1,"woh kabhi time per nhi ata, mujhe bilkul pasand nhi.",negative
+20,roman,2,Wo kabhi time per nhi ata mujhe ye bilkul acha nhi lagta,negative
+20,roman,3,"Woh kabhi Waqat par nahi ata , mujhay bilkul Pasand nahi ,",negative
+20,roman,4,"Wo kabhi waqt par nahi ata, mujhy bilkul pasand nahi.",negative
+20,roman,5,"woh kabhi waqt par nahi aata, mujhe bilkul pasand nahi.",negative
+20,roman,6,"woh kabhi waqt pr nahi ata, mujhe bilkul pasand nahi.",negative
+20,roman,7,"Wo kabhi waqt par nahi aata, mujhe bilkul Pasand nahi",negative
+20,roman,8,"Wo kabhi waqt par nhi ata , mujhay bilkul pasand nhi",negative
+20,roman,9,"Wo kabhi waqt par nhe ata, mjhy bilkul pasnd nhe",negative
+20,roman,10,Wo kabhi time pr nhi ata isi liyay mujhey bilkul pasand nhi,negative
+20,roman,11,Wo kabhi waqt par nai ata mujhe bilkul pasand nai,negative
+20,roman,12,"wo kabhi time par nahi ata, mujhay bilkul passand nai.",negative
+20,roman,13,"Wo kabhi time par nahi ata, mujhe bilkul pasand nahi.",negative
+20,roman,14,wo kabi time py nai ata muje bilkul psnd nai,negative
+20,roman,15,Wo kabhi time pr nahi ata mujhey bht bura lagta hai,negative
+20,roman,16,"Wo kabhi waqt pai nhi ata, mujhe bilkul Pasand nhi",negative
+20,ur,0,وہ کبھی وقت پر نہیں آتا، مجھے بالکل پسند نہیں۔,negative
+21,en,0,I have sent you the link on WhatsApp.,neutral
+21,roman,1,mein ne tumhein link whatsapp per send kardiya hai.,neutral
+21,roman,2,Maine link whatsapp per bhej dia hai,neutral
+21,roman,3,Mene tumhay link Whatsapp par Bhej diya hai,neutral
+21,roman,4,Mainy tumhy link whatsapp par bheja hai.,neutral
+21,roman,5,mein ne tumhain link whatsapp par bhej dia hai.,neutral
+21,roman,6,maine tumhey link whatsapp pr bhejdiya hai.,neutral
+21,roman,7,mein ne tumhe link WhatsApp par bhej diya hr,neutral
+21,roman,8,Mai nay tumhe link whatsapp par bhej diya hai,neutral
+21,roman,9,Mainy tmhy link whatsapp par bhej diya ha,neutral
+21,roman,10,mainay tumhain whatsapp pr link send krdi hai,neutral
+21,roman,11,Mein ne tumhe link whatsapp par bhej diya hai,neutral
+21,roman,12,mein nai thumhai link whatsapp par baijh diya hai.,neutral
+21,roman,13,Main na tumhe link whatsapp par bhyj dia hai.,neutral
+21,roman,14,mainy tumy link whatsapp py bhej diya hai,neutral
+21,roman,15,Mei link send krta whatsapp pr,neutral
+21,roman,16,Mai nai Tumhe link Whatsapp par bhej diya hai,neutral
+21,ur,0,میں نے تمہیں لنک واٹس ایپ پر بھیج دیا ہے۔,neutral
+22,en,0,The weather has become lovely after the rain.,positive
+22,roman,1,baarish ke baad mausum bohat pyaara hogya hai.,positive
+22,roman,2,Barish k baad mausam bohat pyara hogya,positive
+22,roman,3,Barish ke baad mosom bohot payara ho gaya hai,positive
+22,roman,4,Barish k baad mosam bohat pyara hogaya hai.,positive
+22,roman,5,baarish ke baad mausam bohat pyara ho gaya hai.,positive
+22,roman,6,baarish ke baad mausam boht pyara ho gaya hai.,positive
+22,roman,7,Barish ke Baad mausam bohot pyara ho gya he,positive
+22,roman,8,Baarish k baad mosam bohot payara ho gaya hai,positive
+22,roman,9,Barish k bd mosam boht pyara ho gya ha,positive
+22,roman,10,barish kai baad mausam kitna mazay ka hogaya hai,positive
+22,roman,11,Barish ke baad musam bohut pyaara ho gaya hai,positive
+22,roman,12,baarish kai baad mosam bohat piyara ho gaya hai.,positive
+22,roman,13,Barish ka baad mosam bohat pyara ho gaya hai.,positive
+22,roman,14,barish k bad mosam bohat pyara hogya hai,positive
+22,roman,15,Mausam acha hogya barish k baad,positive
+22,roman,16,Barish Kai Baad mausam boht pyara hogya hai,positive
+22,ur,0,بارش کے بعد موسم بہت پیارا ہو گیا ہے۔,positive
+23,en,0,"The paper was very hard, I did not understand anything.",negative
+23,roman,1,"paper bohat mushkil tha, mujhe kuch samajh nhi aya.",negative
+23,roman,2,Paper bohat mushkil tha kuch samajh nhi aya,negative
+23,roman,3,"Paper bohot mushkil tha ,mujhay Kuch samajh nahi aya",negative
+23,roman,4,"Paper bohat mushkil tha, mujhy kuch samjh nahi aya.",negative
+23,roman,5,"paper bohat mushkik tha, mujhe kuch samajh nahi aaya.",negative
+23,roman,6,"paper boht mushkil tha, mujhe kuch samjh nahi aya.",negative
+23,roman,7,"Paper bohot mushkill tha, mujhe Kuch samajh nahi aaya",negative
+23,roman,8,Paper bohot mushkil tha mujhay kuch samajh nhi aya,negative
+23,roman,9,"paper boht mushkil tha, mjhy kuch samjh nhe aya",negative
+23,roman,10,"paper itna mushkil tha, mujhey kuch samjh nhi aya",negative
+23,roman,11,Paper bohut mushkil tha mujhe kuch samaj nai aya,negative
+23,roman,12,"paper bohat mushkil tha, mujhay kuch samajh nahi aya.",negative
+23,roman,13,"Paper bohat mushkil tha, mujhe kuch samjh nahi aya.",negative
+23,roman,14,paper bohat mushkil tha mujay kuch smj ni aya,negative
+23,roman,15,Paper tough tha samajh nahi aayi,negative
+23,roman,16,"Paper boht mushkil tha, mujhe Kuch samjh nhi aya",negative
+23,ur,0,پیپر بہت مشکل تھا، مجھے کچھ سمجھ نہیں آیا۔,negative
+24,en,0,Have you eaten lunch?,neutral
+24,roman,1,kya tum ne dupehar ka khana khaliya?,neutral
+24,roman,2,Kia tumne dopeher ka khaana khaa lia?,neutral
+24,roman,3,Kia Tum nay dopaher ka Khana khaya,neutral
+24,roman,4,Kia tumny dupaher ka khana kha lia hai?,neutral
+24,roman,5,kia tum ne dopeher ka khana kha lia hai?,neutral
+24,roman,6,kya tumney dopehr ka khana kha liya hai?,neutral
+24,roman,7,Kya aap ne dupeher ka Khana kha Liya he,neutral
+24,roman,8,Kya tum nay duphr ka khana kha liya hai,neutral
+24,roman,9,Kya tumny dopahar ka khana kha liya ha?,neutral
+24,roman,10,kya tum nai dupehr ka khana kha liya hai?,neutral
+24,roman,11,Kya tum ne dupehar ka khana kha liya hai,neutral
+24,roman,12,kiya tum nai dopaiher ka khana khaya hai?,neutral
+24,roman,13,Kia tum na dopaher ka khana kha lia hai?,neutral
+24,roman,14,Kya tumny lunch krliya hai?,neutral
+24,roman,15,Tumney khana kha liya?,neutral
+24,roman,16,Kya Tum nai dopeher ka Khana kha liya hai?,neutral
+24,ur,0,کیا تم نے دوپہر کا کھانا کھا لیا ہے؟,neutral
+25,en,0,The trip with all my friends was great fun.,positive
+25,roman,1,sab doston ke saath trip per bohat maza aya.,positive
+25,roman,2,Saare doston k saath trip per boht maza aya,positive
+25,roman,3,Sab dostoon ke Sath trip par bohot Maza aya,positive
+25,roman,4,Sab doston k sath trip par bohat maza aya.,positive
+25,roman,5,sab doston ke saath trip par bohat maza aaya.,positive
+25,roman,6,sab doston ke sath trip pr boht maza aya.,positive
+25,roman,7,sab doston ke Sath trip par bohot maza aaya,positive
+25,roman,8,Sab doston k saath trip par bohot maza aya,positive
+25,roman,9,Sab doston k sath trip par boht maza aya,positive
+25,roman,10,sub friends kai sath trip pr bht maza aya,positive
+25,roman,11,Sub doston ke sath trip par bohut maza aya,positive
+25,roman,12,sab doostoun kai saath trip par bohat maza aya.,positive
+25,roman,13,Sab doston ka sath trip par bohat maza aya.,positive
+25,roman,14,Sab friends k sath trip py bohat maza aya,positive
+25,roman,15,Sb k sth trip pr shugal lagta hai,positive
+25,roman,16,Sab dosto Kai sath trip or boht Maza aya,positive
+25,ur,0,سب دوستوں کے ساتھ ٹرپ پر بہت مزہ آیا۔,positive
+26,en,0,There is so much trash in the street that it is hard even to walk.,negative
+26,roman,1,gali mein itna gand hai ke chalna bhi mushkil hai.,negative
+26,roman,2,Street main itna gand hai k chalna bhi mushkil,negative
+26,roman,3,Gali Mai itna gund hai ke chalna bhe mushkil hai,negative
+26,roman,4,Gali ma itna gaand hai chalna mushkil hai.,negative
+26,roman,5,gali mein itna gand hai ke chalna bhi mushkil hai.,negative
+26,roman,6,gully mai itna gand hai ke chalna bhi mushkil hai.,negative
+26,roman,7,Gali mein itna gand he ke chalna bhi mushkill he,negative
+26,roman,8,Gali mai itna gand hai k chalna bhi mushkil hai,negative
+26,roman,9,Gali main itna gand hai k chalna b mushkil ha,negative
+26,roman,10,gali itni gandi hai kai chalna bhi mushkil hai,negative
+26,roman,11,Gali mein itna gand hai keh chalna bhi mushkil hai,negative
+26,roman,12,gaali mein ithna ghand hai keh chalna bhi mushki hai.,negative
+26,roman,13,Gali main itna gand hai kah chalna bhi mushkil hai.,negative
+26,roman,14,gali me itna gand hai k walk krna mushkil,negative
+26,roman,15,Gali mei bht gand hai bahr na jana,negative
+26,roman,16,Gali mak itna gnd hai Kai chlna bhi mushkil hai,negative
+26,ur,0,گلی میں اتنا گند ہے کہ چلنا بھی مشکل ہے۔,negative
+27,en,0,The library closes at five o'clock on Saturday.,neutral
+27,roman,1,library saturday ke din 5 bajay band hoti hai.,neutral
+27,roman,2,Library saturday wale din 5 baje band ho jati,neutral
+27,roman,3,Library haftay Kay din 5 baje band Hoti hai,neutral
+27,roman,4,Library haftay k din 5 bajy band hoti hai.,neutral
+27,roman,5,library haftay ke din paanch bajay band hoti ahi.,neutral
+27,roman,6,library haftey ke din 5 bajey band hoti hai.,neutral
+27,roman,7,Library haftay ka din paanch bajay band hoti he,neutral
+27,roman,8,Library hafte k din paanch baje band hoti hai,neutral
+27,roman,9,Library hafty k din 5 bjy bnd hoti ha,neutral
+27,roman,10,library Saturday ko 5 bajay band hoti hai,neutral
+27,roman,11,Library hafte ke din panch baje band hoti hai,neutral
+27,roman,12,library saturday ko 5 bajaye band hoti hai.,neutral
+27,roman,13,Library haftay ka din 5 bajy band hoti hai.,neutral
+27,roman,14,Library saturday ko 5 bajay band hoti hai,neutral
+27,roman,15,Library saturday ko 5 bjey band hoti hai,neutral
+27,roman,16,Librarian haftai Kai din 5 bajai bn hota hai,neutral
+27,ur,0,لائبریری ہفتے کے دن پانچ بجے بند ہوتی ہے۔,neutral
+28,en,0,The children are very happy playing in the garden.,positive
+28,roman,1,bachay park mein khel kar bohat khush horhe hain.,positive
+28,roman,2,Bachay park main khel kr bohat khush ho rhe the,positive
+28,roman,3,Bachay Bagh Mai khail kar bohot Khush ho rahay hain,positive
+28,roman,4,Bachay baagh ma khel kar bohat khush ho rahy hain.,positive
+28,roman,5,bachay baagh mein khel kar bohat khush ho rahay hain.,positive
+28,roman,6,bachey bagh mai khel ker boht khush ho rahey hain.,positive
+28,roman,7,Bachay baagh mein khel kar bohot khush ho rahay hein,positive
+28,roman,8,Bache baagh mai khel kar bohot khudh ho rahay hein,positive
+28,roman,9,Bachy baagh ma khel kr boht khush ho rhy hain,positive
+28,roman,10,bachay park main khel kr bht khush horahay hain,positive
+28,roman,11,Bache baag mein khel kar bohut khush ho rahe hain,positive
+28,roman,12,bachay baag mein khail kar bohat khush ho rahay hain.,positive
+28,roman,13,Bachy baagh main khail kar bohat khush ho rahy hyn.,positive
+28,roman,14,bachy park me khel kr bohat khush horaye hain,positive
+28,roman,15,Bachey park mei khel kr bht khush huey,positive
+28,roman,16,Bachai Bagh Mai khail kr boht Khush ho rhai hai,positive
+28,ur,0,بچے باغ میں کھیل کر بہت خوش ہو رہے ہیں۔,positive
+29,en,0,"We got late again because of traffic, the day was ruined.",negative
+29,roman,1,"traffic ki wajah se phir late hogaye, din kharab hogaya.",negative
+29,roman,2,Traffic ki wajah se latw hogye sara din barbaad hogya,negative
+29,roman,3,"Traffic ke wajha say phir late ho Gai , din barbaad ho gaya",negative
+29,roman,4,"Traffic ki waja sy phir late hogaye, din barbaad hogaya.",negative
+29,roman,5,"traffic ki waja sai phir late ho gaye, din barbaad ho gaya.",negative
+29,roman,6,"traffic ki wajah se phir late hogaye, din barbaad ho gaya.",negative
+29,roman,7,"Traffic ki wajah se phir late ho gaye, din barbad ho gya",negative
+29,roman,8,Traffic ki waja say phir late ho gaye din barbad ho gaya,negative
+29,roman,9,"Traffic ki wja s phr late ho gye, din brbad ho gya",negative
+29,roman,10,"traffic ki waja say phir late hogayay, poora din zaya hogaya",negative
+29,roman,11,Traffic ki waja se phir late ho gaye din barbaad ho gaya,negative
+29,roman,12,"traffic ki waja sai phir late ho gaye, din barbaad ho gaya.",negative
+29,roman,13,"Traffic ki waja sa phir late ho gaye, din barbaad ho gaya.",negative
+29,roman,14,Traffic ki wjah sy phir late hogaye din waste hogya,negative
+29,roman,15,"Traffic ki wja se late hogaye, poora din zaya hogya",negative
+29,roman,16,"Traffic ki waja sai phir late hogye, din barbaad hogya",negative
+29,ur,0,ٹریفک کی وجہ سے پھر لیٹ ہو گئے، دن برباد ہو گیا۔,negative
+30,en,0,Tell me where this road goes.,neutral
+30,roman,1,mujhe btao ke ye raasta kahan jaata hai.,neutral
+30,roman,2,Mujhe batao ye raasta kidher jata,neutral
+30,roman,3,Mujhay batao ye Rasta Kahan jata hai,neutral
+30,roman,4,Mujhy btao k ye rasta kahan jata hai?,neutral
+30,roman,5,mujhe batao ke ye rasta kahan jata hai.,neutral
+30,roman,6,mujhe batao ke ye rasta kahan jata hai.,neutral
+30,roman,7,Mujhe batao ke ye Rasta Kahan jata he,neutral
+30,roman,8,Mujhay batao k ye rasta kaha jata hai,neutral
+30,roman,9,Mjhy btao k yeh rasta kahan jata ha,neutral
+30,roman,10,mujhey batao yai rasta kidher jata hai?,neutral
+30,roman,11,Mujhe batao keh ye raasta kahan jata hai,neutral
+30,roman,12,mujhay batao keh yay raasta kahan jata hai,neutral
+30,roman,13,Mujhe btao yah rasta kahan jata hai?,neutral
+30,roman,14,muje btao ye rasta kahan jata hai,neutral
+30,roman,15,Ye rasta kahan jata hai?,neutral
+30,roman,16,Mujhe btao Kai yai Rasta kaha jata hai,neutral
+30,ur,0,مجھے بتاؤ کہ یہ راستہ کہاں جاتا ہے۔,neutral
+31,en,0,Write me an email asking for leave.,neutral
+31,roman,1,mujhe chutti ke liye aik mail likhdo.,neutral
+31,roman,2,Mujhe chutti k lye ek email likh do,neutral
+31,roman,3,Mujhay chhuti ke liye aik email likh do,neutral
+31,roman,4,Mujhy chuti k liye ek email likh do.,neutral
+31,roman,5,mujhe chhutti ke liye aik email likh do.,neutral
+31,roman,6,mujhe chuti ke liye aik email likh do.,neutral
+31,roman,7,Mujhe chhuti ke Liye aik E-mail likhbde,neutral
+31,roman,8,Mujhay chuti k liyay aik email likh do,neutral
+31,roman,9,Mjhy chutti k lye ek email likh do,neutral
+31,roman,10,mujhey chutti krnai kai liyay please aik email likdho,neutral
+31,roman,11,Mujhe chuti ke liye aik email likh do,neutral
+31,roman,12,mujhay chutti kai liye aik email likhdo.,neutral
+31,roman,13,Mujhe chutti ka liye ak email likh dou.,neutral
+31,roman,14,Muje chutti k liye aik email likh do,neutral
+31,roman,15,Mujh chutti k liey ek email likh do,neutral
+31,roman,16,Mujhe chuti Kai liye aik email likhdo,neutral
+31,ur,0,مجھے چھٹی کے لیے ایک ای میل لکھ دو۔,neutral
+32,en,0,Explain the meaning of this in simple words.,neutral
+32,roman,1,iss ka easy words mein meaning samjhado.,neutral
+32,roman,2,Iska easy lafzon main matlab samjha do,neutral
+32,roman,3,Iss ka assan alfaaz Mai matlb samjha do,neutral
+32,roman,4,Iss ka asaan alfaaz ma matlab samjha do.,neutral
+32,roman,5,is ka aasaan alfaz mein matlab samjha do.,neutral
+32,roman,6,uss ka saan ilfaaz mai matlab do.,neutral
+32,roman,7,Is ka asaan alfaaz mein Matlab samjha do,neutral
+32,roman,8,Iss k asaan ilfaaz mai matlab samjha do,neutral
+32,roman,9,iska asaan alfaaz ma matlab smjha do,neutral
+32,roman,10,mujhey asaan lafzon main iska matlab samjha do,neutral
+32,roman,11,Is ka asaan alfaaz mein matlab samaja do,neutral
+32,roman,12,es ka easy words mein mathlab samjha do.,neutral
+32,roman,13,Is ka asaan alfaaz ma matlab samjha dou.,neutral
+32,roman,14,Is ka simple words me meaning smjha do,neutral
+32,roman,15,Mujh simple words mei bata do,neutral
+32,roman,16,Is ma asan alfaz Mai Matlab samjha do,neutral
+32,ur,0,اس کا آسان الفاظ میں مطلب سمجھا دو۔,neutral
+33,en,0,Make a short summary of this paragraph.,neutral
+33,roman,1,iss paragraph ki summary batado.,neutral
+33,roman,2,Iss paragraph ki chotti si summary bana do,neutral
+33,roman,3,Iss paragraph ka chhota sa khulasa bana do,neutral
+33,roman,4,Is paragraph ka chotay sa khulasa bana do.,neutral
+33,roman,5,is paragraph ka chhota sa khulasa bana do.,neutral
+33,roman,6,iss paragraph ka chora sa khulasa bana do.,neutral
+33,roman,7,Is paragraph ka chota sa khulasa bana do,neutral
+33,roman,8,Iss paragraph ka chota sa khulasa bana do,neutral
+33,roman,9,Is paragraph ka chota sa khulasa bna do,neutral
+33,roman,10,is paragraph ko summarise krdo,neutral
+33,roman,11,Is paragraph ka chota sa kulasa bana do,neutral
+33,roman,12,es paragraph ki chota si summary bana do.,neutral
+33,roman,13,Is paragraph ka chota sa khulasa bana dou.,neutral
+33,roman,14,Is paragraph ki choti c summary bana do,neutral
+33,roman,15,Eski choti si aummary bana do,neutral
+33,roman,16,Is paragraph ka chota sa khulasa bna do,neutral
+33,ur,0,اس پیراگراف کا چھوٹا سا خلاصہ بنا دو۔,neutral
+34,en,0,Remind me tomorrow at seven in the morning.,neutral
+34,roman,1,mujhe kal subha 7 bajay remind kara dena.,neutral
+34,roman,2,Mujhe kal subha 7 baje yaad krwa dena,neutral
+34,roman,3,Mujhay subha saat baje yaad dila dena,neutral
+34,roman,4,Mujhy kal subha 7 bajy yaad dila dena.,neutral
+34,roman,5,mujhe kal subha saat bajay yaad dila dena.,neutral
+34,roman,6,mujhe kal subha saat bajey yaad dila dena.,neutral
+34,roman,7,mujhe Kal subah Saath bajay yaad dila dena,neutral
+34,roman,8,Mujhay kal subha saat baje yaad dila dena,neutral
+34,roman,9,Mujhy kal sbh 7 bjy yaad dila dena,neutral
+34,roman,10,mujhey kul subha 7 bajay reminder day daina,neutral
+34,roman,11,Mujhe kal subah 7 baje yaad se utha dena,neutral
+34,roman,12,mujhay kal subha 7 bajaye yaad dila daina,neutral
+34,roman,13,Mujhe kal subha 7 bajy yaad dila deena.,neutral
+34,roman,14,Muje kal subah 7 bajay yad dila dena,neutral
+34,roman,15,Mujh kal subah 7 bajey remind krwa dena,neutral
+34,roman,16,Mujhe Kal subha saat bajai yaad dila dena,neutral
+34,ur,0,مجھے کل صبح سات بجے یاد دلا دینا۔,neutral
+35,en,0,"Why is this code not running, fix it.",neutral
+35,roman,1,"ye code kyun nhi chal raha, sahi kardo.",neutral
+35,roman,2,Ye code kiun nhi chal rha theek krdo,neutral
+35,roman,3,"Ye code nahi chal Raha , theek kar do",neutral
+35,roman,4,"Ye code kyu nahi chal raha, theek kar do.",neutral
+35,roman,5,"ye code kiun nahi chal rha, theek kar do.",neutral
+35,roman,6,"ye code kyun nahi chal rha, theek ker do.",neutral
+35,roman,7,"ye code kyun nahi chal rha, theek kar do",neutral
+35,roman,8,"Ye code kyu nhi chal raha , theek kar do",neutral
+35,roman,9,"Yeh code kyu nhe chal rha, thk krdo",neutral
+35,roman,10,"yai code kyun nhi chal raha, mujhey theek kr do",neutral
+35,roman,11,Ye code kyun nai chal raha? theek ker do,neutral
+35,roman,12,"yay kuin nahi chal raha, theek kardo.",neutral
+35,roman,13,"Yah code kiu nahe cahl raha, theek kar dou.",neutral
+35,roman,14,Ye code kyun nai chalra theek krdo,neutral
+35,roman,15,Ye code kyn nahi chal raha,neutral
+35,roman,16,"Yai code kyu nhi chal rha, theek kr do.",neutral
+35,ur,0,یہ کوڈ کیوں نہیں چل رہا، ٹھیک کر دو۔,neutral
+36,en,0,Tell me an easy recipe for dinner.,neutral
+36,roman,1,raat ke khanay ke liye koi acha idea do.,neutral
+36,roman,2,Raat k khaane k lye koi asaan recipe batao,neutral
+36,roman,3,Raat ke khane Kay Liye koi assan tarqeeb batao,neutral
+36,roman,4,Raat k khanay k liye koi asaan tarqeeb batao..,neutral
+36,roman,5,raat ke khanay ke liye kui aasaan tarkeeb batao.,neutral
+36,roman,6,raat ke khaney ke liye koi asaan tarqeeb batao.,neutral
+36,roman,7,Raat ke khanay ke Liye koi asaan tarqeen batao,neutral
+36,roman,8,Raat k khaane k liyay koi asaan tarqeeb batao,neutral
+36,roman,9,Raat k khany k lye koi asan tarqeeb btao,neutral
+36,roman,10,raat kai khanay kai liyay koi asaan option batao,neutral
+36,roman,11,Raat ke khane ke liye koyi asaam terkeeb batao,neutral
+36,roman,12,raat kai khanay kai liye koi asaan thareeka batao.,neutral
+36,roman,13,Raat ka khany ka liye koi asaan tarkeeb btao.,neutral
+36,roman,14,Raat k dinner k liye koi simple recipe bta do,neutral
+36,roman,15,Raat k khaney k liey koi asan recipe batao,neutral
+36,roman,16,Raat Kai khanai Kai liye asan tarkeeb btao,neutral
+36,ur,0,رات کے کھانے کے لیے کوئی آسان ترکیب بتاؤ۔,neutral

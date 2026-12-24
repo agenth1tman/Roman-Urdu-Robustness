@@ -203,12 +203,21 @@ def convert_responses(export: pd.DataFrame, sentences: pd.DataFrame) -> tuple[pd
                 usable[sid] = text
         if not usable:
             continue
+
+        # An answer with under half or over twice the words shown is odd. One or two
+        # are kept and reported. If most are odd, the person was doing something
+        # else, such as replying to the sentences, and the whole response goes.
+        lengths = {sid: (len(t.split()), len(wanted.loc[sid, "ur"].split())) for sid, t in usable.items()}
+        odd = {sid: pair for sid, pair in lengths.items() if pair[0] < pair[1] / 2 or pair[0] > pair[1] * 2}
+        if len(odd) > len(usable) / 2:
+            notes.append(f"response {number}: left out, {len(odd)} of {len(usable)} answers are far too short or long")
+            continue
+        for sid, (typed, shown) in odd.items():
+            notes.append(f"response {number}, sentence {sid}: kept, but check it ({typed} words typed, {shown} shown)")
+
         writer_id += 1
         for sid, text in usable.items():
             rows.append((sid, "roman", writer_id, text, wanted.loc[sid, "label"]))
-            typed, shown = len(text.split()), len(wanted.loc[sid, "ur"].split())
-            if typed < shown / 2 or typed > shown * 2:
-                notes.append(f"response {number}, sentence {sid}: kept, but check it ({typed} words typed, {shown} shown)")
 
     table = pd.DataFrame(rows, columns=COLUMNS)
     return table.sort_values(["sentence_id", "script", "writer_id"]).reset_index(drop=True), notes
