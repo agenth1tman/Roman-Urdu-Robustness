@@ -6,8 +6,10 @@ RUSAD, a public set of 11,000 Roman Urdu reviews marked positive or negative.
 Then we ask it about our own sentences, once per writer.
 
 If two writers' spellings of the same sentence get different answers, that is
-a "flip". Meaning did not change, only spelling, so every flip is an error
-caused by spelling.
+a "flip". The writers were shown the same sentence, so its sentiment should not
+depend on who typed it. A flip can come from spelling, but some writers also
+changed a word, so run_all.py counts flips a second time without those answers
+(see wording.py).
 
 RUSAD has no neutral class, so the classifier can only say positive or
 negative. Flips are counted on all sentences; accuracy only on the sentences

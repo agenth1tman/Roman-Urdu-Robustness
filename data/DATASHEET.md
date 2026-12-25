@@ -10,9 +10,9 @@ One row per sentence, per script, per writer.
 | --- | --- |
 | `sentence_id` | Which sentence (whole number) |
 | `script` | `en` (English), `ur` (Urdu script) or `roman` (Roman Urdu) |
-| `writer_id` | A number standing for one writer. No names are stored. Writer 0 wrote the English and Urdu-script versions. |
+| `writer_id` | A number standing for one writer. No names are stored. 0 is not a person: it marks the English and Urdu-script versions of each sentence. |
 | `text` | The sentence as typed |
-| `label` | `positive`, `negative` or `neutral`, chosen by the author of the sentence |
+| `label` | `positive`, `negative` or `neutral`, set when the sentence was drafted, before any responses were collected |
 
 ## How it was collected
 
