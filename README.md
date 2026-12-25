@@ -148,3 +148,7 @@ RUSAD is downloaded when the code runs and is not stored here. One of its 11,000
 - Spelling variation in Roman Urdu is an established research topic. This is one small measurement of it.
 
 </details>
+
+## Licence
+
+The code is under the [MIT licence](LICENSE). Everything in `data/` is under [CC BY 4.0](data/LICENSE.md): use it freely, with credit. The models and RUSAD keep their own licences, listed above.
