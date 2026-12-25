@@ -16,9 +16,8 @@
 
 Many people type Urdu in English letters, and there is no standard way to spell it. Here is one sentence from this dataset, as three people typed it:
 
-| | |
+| Urdu script | اس نے مجھ سے جھوٹ کیوں بولا، بہت دکھ ہوا۔ |
 | --- | --- |
-| **Urdu script** | اس نے مجھ سے جھوٹ کیوں بولا، بہت دکھ ہوا۔ |
 | **English** | Why did he lie to me, it really hurt. |
 | **Writer 5** | us ne mujh sai jhoot kiun bola, bohat dukh hua. |
 | **Writer 9** | Usny mujhsy jhoot kyu bola, boht dukh huwa |
@@ -59,16 +58,9 @@ The gap between the two scripts measures Roman Urdu as a whole, not only the dif
 
 ## How it works
 
-```mermaid
-flowchart LR
-    A[Sentences in<br>Urdu script] --> B[People type them<br>in Roman Urdu]
-    B --> C[3 pretrained<br>models]
-    C --> E1[E1<br>Tokens]
-    C --> E2[E2<br>Meaning]
-    C --> E3[E3<br>Sentiment]
-    B --> N[Spelling<br>normaliser]
-    N --> E4[E4<br>Repeat E2 and E3]
-```
+1. People see a sentence in Urdu script and type it in Roman Urdu, the way they would text a friend.
+2. Three pretrained models read every spelling, plus the English and Urdu-script versions.
+3. Four experiments compare what the models make of them:
 
 | | Question | How it is measured |
 | --- | --- | --- |
