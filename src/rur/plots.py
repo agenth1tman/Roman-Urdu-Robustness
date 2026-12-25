@@ -78,8 +78,12 @@ def tokens_per_word(summary: pd.DataFrame, note: str, out: Path) -> Path:
     return _save(fig, out / "e1_tokens_per_word.png")
 
 
-def _dot_chart(summary, metric, title, xlabel, note, path, chance: float | None = None) -> Path:
-    """One dot per model with its interval; used for E2 and E3."""
+def _dot_chart(summary, metric, title, xlabel, note, path, chance: float | None = None,
+               reference: str | None = None) -> Path:
+    """One dot per model with its interval; used for E2 and E3.
+
+    `reference` is a second metric drawn as hollow dots, to compare against.
+    """
     rows = _pick(summary, metric).loc[_models(summary)]
     fig, ax = plt.subplots(figsize=(7, 1.2 + 0.6 * len(rows)))
     y = np.arange(len(rows))[::-1]
@@ -89,6 +93,11 @@ def _dot_chart(summary, metric, title, xlabel, note, path, chance: float | None 
             fmt="o", color=_colour(model), ecolor=INK, elinewidth=1, capsize=3, markersize=9,
         )
         ax.text(row["high"] + 0.02, position, f"{row['estimate']:.0%}", va="center", fontsize=9, color=INK)
+    if reference and reference in set(summary["metric"]):
+        other = _pick(summary, reference).loc[rows.index]
+        ax.plot(other["estimate"], y, "o", color="white", markeredgecolor=SOFT_INK, markeredgewidth=1.5, markersize=9)
+        ax.text(other["estimate"].iloc[0], len(rows) - 0.55, "from Urdu script", fontsize=8, color=SOFT_INK, ha="center", va="bottom")
+        ax.text(rows["estimate"].iloc[0], len(rows) - 0.55, "from Roman Urdu", fontsize=8, color=SOFT_INK, ha="center", va="bottom")
     if chance is not None:
         ax.axvline(chance, color=SOFT_INK, linewidth=1, linestyle=":")
         ax.text(chance + 0.01, len(rows) - 0.55, "guessing", fontsize=8, color=SOFT_INK, va="bottom")
@@ -104,8 +113,9 @@ def _dot_chart(summary, metric, title, xlabel, note, path, chance: float | None 
 
 def retrieval(summary: pd.DataFrame, note: str, out: Path, n_sentences: int) -> Path:
     return _dot_chart(
-        summary, "retrieval_roman_to_en", "Finding the right English sentence from a Roman Urdu spelling",
-        "share of spellings matched to the correct sentence", note, out / "e2_retrieval.png", chance=1 / n_sentences,
+        summary, "retrieval_roman_to_en", "How often the right English sentence is found",
+        "share matched to the correct sentence", note, out / "e2_retrieval.png", chance=1 / n_sentences,
+        reference="retrieval_ur_to_en",
     )
 
 

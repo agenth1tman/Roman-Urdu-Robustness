@@ -126,6 +126,6 @@ def load_parallel(path: str | Path) -> pd.DataFrame:
 
 
 def writers_per_sentence(df: pd.DataFrame) -> pd.Series:
-    """Number of Roman Urdu writers for each sentence (the brief asks for 15 or more)."""
+    """Number of Roman Urdu writers for each sentence (the aim was 15 or more)."""
     roman = df[df["script"] == "roman"]
     return roman.groupby("sentence_id")["writer_id"].nunique()

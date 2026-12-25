@@ -1,7 +1,5 @@
 # Data sheet for `parallel.csv`
 
-> Draft. Every line marked TODO must be filled in by the person who collected the data. Nothing here may be guessed.
-
 ## What it is
 
 One row per sentence, per script, per writer.
@@ -16,16 +14,16 @@ One row per sentence, per script, per writer.
 
 ## How it was collected
 
-- Who wrote the sentences, English and Urdu-script versions: TODO
-- Who typed the Roman Urdu versions (how many people, from where): TODO
-- Dates of collection: TODO
-- What writers were shown and the exact instruction they were given: TODO
-- Tool used to collect responses: TODO
+- Origin of the 36 sentences (English and Urdu script): not recorded here yet.
+- Roman Urdu versions: typed by 16 people. Their ages, home cities and first languages were not asked.
+- Date: all responses arrived on 24 December 2026.
+- What writers saw: each sentence in Urdu script only, never a Roman version. They were asked to type it the way they would text a friend, and were told they could mix in English and need not go word for word.
+- Tool: Google Forms.
 
 ## Consent and privacy
 
-- What writers were told about publication: TODO
-- Whether any names, emails or timestamps were collected, and what was removed before publishing: TODO
+- Every writer was asked "Do you agree that your answers can be published anonymously?" Only answers from people who agreed are included.
+- The form did not collect names or email addresses. Google Forms recorded a timestamp for each response; timestamps were removed and are not published.
 
 ## Cleaning
 
@@ -35,5 +33,5 @@ One row per sentence, per script, per writer.
 
 ## Known limits
 
-- Number of sentences and writers per sentence: see the Results section of the README, which is generated from this file.
-- Other limits (who the writers are, how representative they are): TODO
+- 16 writers is a small group, and nothing was recorded about who they are. They should not be taken as representative of everyone who types Roman Urdu.
+- Writers could reword a sentence, so not every difference is a spelling difference. See `wording.csv`.

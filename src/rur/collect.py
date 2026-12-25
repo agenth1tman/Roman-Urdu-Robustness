@@ -26,7 +26,7 @@ from rur.data import COLUMNS, LABELS, DataError, clean_text, has_urdu_letters, r
 
 SENTENCE_COLUMNS = ["sentence_id", "label", "en", "ur"]
 
-# 30 sentences as in the brief, plus 6 requests ("write me an email"), which are neutral.
+# 30 everyday sentences, plus 6 requests ("write me an email"), which are neutral.
 PLAN = {"positive": 10, "negative": 10, "neutral": 16}
 
 CONSENT_QUESTION = "Do you agree that your answers can be published anonymously?"

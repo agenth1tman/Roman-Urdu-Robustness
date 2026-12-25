@@ -139,7 +139,7 @@ def _paired(per_sentence: pd.DataFrame, metric: str, a: tuple[str, str], b: tupl
         ]
         return rows.set_index("sentence_id")[["num", "den"]]
 
-    both = pick(*a).join(pick(*b), lsuffix="_a", rsuffix="_b", how="inner")
+    both = pick(*a).merge(pick(*b), left_index=True, right_index=True, suffixes=("_a", "_b"))
     return difference_ci(both["num_a"], both["den_a"], both["num_b"], both["den_b"])
 
 
@@ -223,10 +223,9 @@ def main() -> None:
 
     plots.make_all(summary, int(run_info["sentences"]), int(run_info["writers"]), args.out / "figures")
 
-    block = report.render(tables)
-    (args.out / "results.md").write_text(block + "\n", encoding="utf-8", newline="\n")
+    (args.out / "results.md").write_text(report.render(tables) + "\n", encoding="utf-8", newline="\n")
     if args.data == DEFAULT_DATA and args.out == DEFAULT_OUT:
-        report.update_readme(Path("README.md"), block)
+        report.update_readme(Path("README.md"), report.highlights(tables))
         print("README.md updated")
     else:
         print(f"README.md not touched (not the real data). Preview: {args.out / 'results.md'}")
